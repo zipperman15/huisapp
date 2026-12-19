@@ -1,5 +1,11 @@
 # Huis-app — wat is er veranderd
 
+## 10.15
+- index.html gzip + cache op de server (1 MB → ± 280 KB), ETag blijft.
+- Grotere tikvlakken (terug, tekstknoppen, schuifjes); schakelaars krijgen role=switch en een naam; kleurvakjes een label.
+- Robotstofzuiger in het huisoverzicht en op de tv-pagina.
+- Dubbele thermostaten in één kamer krijgen een onderscheid; smal invulveld bij vast tarief opgelost.
+
 ## 10.14
 - Robotstofzuiger (Roborock) bedienen via de Roborock-cloud (MQTT): start, pauze, dock, per kamer zuigen, zuigkracht, zoek mij.
 - Status live tijdens het zuigen (stand, batterij, m², foutmelding in gewone taal).
