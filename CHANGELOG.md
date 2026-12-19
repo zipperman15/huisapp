@@ -1,5 +1,10 @@
 # Huis-app — wat is er veranderd
 
+## 10.25
+- Welkomstscherm korter (1,1 s eerste keer per 6 uur, anders 0,1 s; fade 0,38 s).
+- Robot in de tekening in de kamer die hij zuigt (bezigKamers), borstel, spoor, schudden bij fout.
+- Kamerweergave: licht vandaag (kWh, €, aandeel).
+
 ## 10.24
 - Fix: morph verving het .oogveld-omhulsel van wachtwoordvelden elke seconde (niet te typen); getypte waarden blijven staan (_getypt), behalve bij een nieuwe waarde van de app.
 - Bezig-teken: streep bovenin + spinner op de aangetikte knop bij POST > 250 ms.
