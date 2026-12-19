@@ -1,5 +1,10 @@
 # Huis-app — wat is er veranderd
 
+## 10.16
+- Robotstofzuiger als stap in momenten en regels (aan = zuigen, uit = dock).
+- Pushbericht als de robot klaar is of vastzit.
+- Energie op de telefoon: huis krimpt bij scrollen (paneel ± 290 → 460 px).
+
 ## 10.15
 - index.html gzip + cache op de server (1 MB → ± 280 KB), ETag blijft.
 - Grotere tikvlakken (terug, tekstknoppen, schuifjes); schakelaars krijgen role=switch en een naam; kleurvakjes een label.
