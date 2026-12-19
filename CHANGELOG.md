@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.17
+- Live-stroom (SSE) stuurt deltas per hoofdsleutel i.p.v. de volledige stand: ± 22 KB/s → ± 1,4 KB/s per telefoon. Nieuwe verbinding krijgt eerst de volledige stand.
+
 ## 10.16
 - Robotstofzuiger als stap in momenten en regels (aan = zuigen, uit = dock).
 - Pushbericht als de robot klaar is of vastzit.
