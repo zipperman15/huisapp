@@ -1,5 +1,11 @@
 # Huis-app — wat is er veranderd
 
+## 10.19
+- Afwezig-modus: aan via Ik ga weg of knop; push bij licht aan (niet door app), Hue-beweging, Eufy-beweging; na 15 min overzicht van wat nog aan staat; uit als een telefoon thuis de app opent of iets bedient.
+- Gastpagina /gast (telefoonweergave van de tv-pagina), QR in Instellingen › Tablet.
+- Maandag 9:00 push met stroom van vorige week (vs week ervoor en vorig jaar; P1 bewaart tot 400 dagen).
+- Melding als binnenlicht overdag 3 uur brandt, met uitknop. lanAdres gecachet.
+
 ## 10.18
 - Fix: update vanaf oudere versies werd geweigerd ('tv.html hoort niet bij de app'). De tv-pagina gaat nu mee als tv-pagina.js.
 - Kleine updates: ondertekende lijst.json met sha256 per bestand + delen/<naam>.gz; de tablet haalt alleen gewijzigde bestanden op, valt anders terug op de volledige bundel.
