@@ -1,5 +1,10 @@
 # Huis-app — wat is er veranderd
 
+## 10.21
+- Robot: knop per kamer (naam-koppeling met Roborock-kamers, verdiepingsbewust, hal = gang).
+- Siri/Opdrachten-uitleg met kopieerbare URL en moment-codes.
+- Morph laat het open-attribuut van <details> staan (klapte dicht bij live-updates). Tailscale-adres gecachet.
+
 ## 10.20
 - Momenten: opeenvolgende lampstappen in dezelfde kamer parallel (6 tegelijk); bridge-uitlezing na lichtstappen gedebounced.
 - GESCHIEDENIS in de app ingekort tot 25 versies (± 45 KB kleiner).
