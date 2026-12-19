@@ -1,5 +1,9 @@
 # Huis-app — wat is er veranderd
 
+## 10.12
+- Te-doen na update, plattegrond knipperen en lampsoort, leren per kamer, robot in huis, Eufy opnieuw
+
+
 ## 10.11
 - Plattegrond, Roborock, nieuwe telefoon, zelfcontrole, poppetjes, snellere muziek, geen namen in code
 
