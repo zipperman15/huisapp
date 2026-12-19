@@ -1,5 +1,10 @@
 # Huis-app — wat is er veranderd
 
+## 10.13
+- Huis-app op de tv (`/tv`): grote pagina, bediening met de pijltjes en OK: momenten, kamers, muziek, Alles uit.
+- Deurbel op de tv: wordt er aangebeld terwijl de tv aan staat, dan opent de tv 30 seconden het beeld van de deurbel.
+- Instellingen: Open op de tv, Test de deurbel, deurbel op de tv aan/uit.
+
 ## 10.12
 - Te-doen na update, plattegrond knipperen en lampsoort, leren per kamer, robot in huis, Eufy opnieuw
 
