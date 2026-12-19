@@ -1,5 +1,9 @@
 # Huis-app — wat is er veranderd
 
+## 10.26
+- Moment-voorbeeld in de tekening (lang drukken › Laat zien in het huis).
+- Tv-pagina: camerabeeld rechtsonder na Eufy-gebeurtenis (45 s), stroomkosten vandaag.
+
 ## 10.25
 - Welkomstscherm korter (1,1 s eerste keer per 6 uur, anders 0,1 s; fade 0,38 s).
 - Robot in de tekening in de kamer die hij zuigt (bezigKamers), borstel, spoor, schudden bij fout.
