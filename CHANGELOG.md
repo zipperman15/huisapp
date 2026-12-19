@@ -1,5 +1,9 @@
 # Huis-app — wat is er veranderd
 
+## 10.20
+- Momenten: opeenvolgende lampstappen in dezelfde kamer parallel (6 tegelijk); bridge-uitlezing na lichtstappen gedebounced.
+- GESCHIEDENIS in de app ingekort tot 25 versies (± 45 KB kleiner).
+
 ## 10.19
 - Afwezig-modus: aan via Ik ga weg of knop; push bij licht aan (niet door app), Hue-beweging, Eufy-beweging; na 15 min overzicht van wat nog aan staat; uit als een telefoon thuis de app opent of iets bedient.
 - Gastpagina /gast (telefoonweergave van de tv-pagina), QR in Instellingen › Tablet.
