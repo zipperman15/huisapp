@@ -1,5 +1,9 @@
 # Huis-app — wat is er veranderd
 
+## 10.22
+- inst.robotBijWeg: robot start 60 s na afwezig (1×/dag). Hue-beweging genegeerd zolang de robot rijdt.
+- bundel.py weigert bestandssoorten die oudere versies niet accepteren.
+
 ## 10.21
 - Robot: knop per kamer (naam-koppeling met Roborock-kamers, verdiepingsbewust, hal = gang).
 - Siri/Opdrachten-uitleg met kopieerbare URL en moment-codes.
