@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.23
+- Daglicht-melding (3 uur licht overdag) standaard uit (inst.dagLichtMeld === true om aan te zetten).
+
 ## 10.22
 - inst.robotBijWeg: robot start 60 s na afwezig (1×/dag). Hue-beweging genegeerd zolang de robot rijdt.
 - bundel.py weigert bestandssoorten die oudere versies niet accepteren.
