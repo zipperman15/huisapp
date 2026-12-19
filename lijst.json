@@ -1,0 +1,90 @@
+{
+"huisapp": true,
+"versie": "10.18",
+"bestanden": {
+"server.js": {
+"sha": "525adf4d538c5fa59e93f482716de0d44d3ec5dacf529793cc5fc7223524b000",
+"grootte": 272001
+},
+"index.html": {
+"sha": "9de8c98bc6df6abbd5c878e8acef7678247a571e19e641c198168e197066fc2e",
+"grootte": 1066962
+},
+"leer.js": {
+"sha": "36bda77daa1cf31ed3deec7b8d83d066d9c0fca48b44077a84a39a6189b20cb8",
+"grootte": 38015
+},
+"energieplan.js": {
+"sha": "338c31b92846a6ca63a4991d26cc77e9bd4f4da20f583fd21d51eec08e4cb1d7",
+"grootte": 18475
+},
+"apparaten.js": {
+"sha": "9e8c206cdf982077519a4651d2556e4f2f01a3405470eadc9d487c24a7d78127",
+"grootte": 22209
+},
+"tado.js": {
+"sha": "b013ab98fedd848915567838e1d493fa3da61f4e750ba789837725c9c5daf827",
+"grootte": 9891
+},
+"smartlife.js": {
+"sha": "e5b88080d6dd408a9052a6ef2a0f2e79455fd3804e82e743f9cb514f9ab2528a",
+"grootte": 12679
+},
+"govee.js": {
+"sha": "9c890fcbc77add60d01e46ce72e858d2684973b2e5b0b2ed6ce5bfb04af0d351",
+"grootte": 5097
+},
+"automaat.js": {
+"sha": "f2ddf1d1126a2a85b59d7b07547fdd51fc806d90a0e65dcc053ed52e8b71cfb8",
+"grootte": 4919
+},
+"thuis-widget.js": {
+"sha": "3bcc9bf8ea9d7f311f94ded2369182ea238df197c0167f0bbd25359456f88155",
+"grootte": 4391
+},
+"energiemeter.js": {
+"sha": "779dcfb410dc8e1313840e0d87d1166d25008b90d9d72d9b3ecf54cdb7ebfcd9",
+"grootte": 11834
+},
+"spotify.js": {
+"sha": "951f87ee84a26a6af2adec964445db53f835e9492dc54097166c9038d8b2cb6d",
+"grootte": 18553
+},
+"vakantie.js": {
+"sha": "3f697bb3fc6256c60c34823bcf8e35e2e585bde34cb08bd387424ed30b3a6dd0",
+"grootte": 2583
+},
+"xbox.js": {
+"sha": "7e7cf068a46d953a4364b1948cf6361a2f25f18042c1039e2316fa035d95460d",
+"grootte": 1930
+},
+"eufy.js": {
+"sha": "32fbd7fc03fe2196cf82e926f5c4332e3818901d7135a57ab47b3c3157e69ca0",
+"grootte": 11095
+},
+"spotifycast.js": {
+"sha": "3571ad22dcbe2d7d3bb61cf6268358a75a5debf7fd64384ae3b0ad357fb591ff",
+"grootte": 6740
+},
+"samsung.js": {
+"sha": "85f3b7c31bf80fac3b04ab9a9ee04f2039955afaadaf4dda3fd7c7bfaedecd7a",
+"grootte": 6185
+},
+"netzoek.js": {
+"sha": "0150e492d57c7730e354f4269395bf02ac6d70c9924cf2c802ace00ac6e3a2ce",
+"grootte": 7752
+},
+"roborock.js": {
+"sha": "d66df734d9d485825549e9610a01f7eb949112a42189e234506e935f7690302d",
+"grootte": 18808
+},
+"tv-pagina.js": {
+"sha": "a7bd5df06a0de32b97afd8dd46809e6a5f84262caf2ee6021710bb662014b756",
+"grootte": 13538
+},
+"icoon.png": {
+"sha": "2d62c5ae5ae1fe9394080034804a6a4bc073fe5779a070905b03ddaffaab3550",
+"grootte": 9568
+}
+}
+}

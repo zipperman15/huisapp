@@ -1,5 +1,9 @@
 # Huis-app — wat is er veranderd
 
+## 10.18
+- Fix: update vanaf oudere versies werd geweigerd ('tv.html hoort niet bij de app'). De tv-pagina gaat nu mee als tv-pagina.js.
+- Kleine updates: ondertekende lijst.json met sha256 per bestand + delen/<naam>.gz; de tablet haalt alleen gewijzigde bestanden op, valt anders terug op de volledige bundel.
+
 ## 10.17
 - Live-stroom (SSE) stuurt deltas per hoofdsleutel i.p.v. de volledige stand: ± 22 KB/s → ± 1,4 KB/s per telefoon. Nieuwe verbinding krijgt eerst de volledige stand.
 
