@@ -1,5 +1,11 @@
 # Huis-app — wat is er veranderd
 
+## 10.24
+- Fix: morph verving het .oogveld-omhulsel van wachtwoordvelden elke seconde (niet te typen); getypte waarden blijven staan (_getypt), behalve bij een nieuwe waarde van de app.
+- Bezig-teken: streep bovenin + spinner op de aangetikte knop bij POST > 250 ms.
+- Nog-te-doen als kaarten in Meldingen; badge telt mee.
+- Eufy-foutmeldingen vertaald.
+
 ## 10.23
 - Daglicht-melding (3 uur licht overdag) standaard uit (inst.dagLichtMeld === true om aan te zetten).
 
