@@ -1,0 +1,402 @@
+# Huis-app — wat is er veranderd
+
+## 10.11
+- Plattegrond, Roborock, nieuwe telefoon, zelfcontrole, poppetjes, snellere muziek, geen namen in code
+
+
+## 10.10
+- Koppelingen gegroepeerd, netwerkzoeker, thermostaatcodes, Eufy cache+waakhond, energie-scroll, veeg-rondje, kopindeling, geen namen in code
+
+
+## 10.9
+- DOM-morph, moment tik-stop, govee direct volgen, Bose naar tv, schakellog, kopknop woonkamer
+
+
+## 10.8
+- Momentstappen parallel, om-en-om parallel, geen volledige hertekening bij alleen metertikken
+
+
+## 10.7.2
+- Tijdvensters i.p.v. exacte minuut, regels opnieuw proberen, back-up inhalen
+
+
+## 10.7.1
+- Licht bij donker: gemist uitzetten wordt ingehaald
+
+
+## 10.7
+- Energieadvies met verdieping (stookschema, sluimer, groepenzoeker), bladen scrollen
+
+
+## 10.6.3
+- Zelf testen hervat waar het stopte
+
+
+## 10.6.2
+- Kerstboom als momentstap, Latenight zet kerstboom uit, slaperig/lijstNaam blijven bewaard
+
+
+## 10.6.1
+- Tijdzone vast op Europe/Amsterdam (Termux rekende in UTC), buitenlampen opnieuw proberen
+
+
+## 10.6
+- Moment stoppen (terug naar de stand ervoor), tv-licht volgt de woonkamer
+
+
+## 10.5.1
+- Spotify Klaar-knop robuust, momenten buiten seizoen beheerbaar
+
+
+## 10.5
+- Batterij-push, bewaking via healthchecks.io, wekelijkse back-up-vraag, gebruikstellers
+
+
+## 10.4
+- Moment Latenight, Samsung-tv aan/uit, deurbel in het donker zet licht aan; schakelaar-bolletjes
+
+
+## 10.3
+- Start met huisoverzicht zonder gekozen kamer; scrollpositie rijen behouden
+
+
+## 10.2.1
+- Fix: confetti ontbrak (klusjes/verjaardag), ntfy-bevestiging; opschonen
+
+
+## 10.2
+- Inslapen met fade-out, Overal in huis, Muziek volgt je, Wekker met muziek, Nu speelt op rustscherm
+
+
+## 10.1
+- Nieuwe muziekpagina (speler, speakers met schakelaar en volume, zoeken, favorieten, recent, top)
+
+
+## 10.0.2
+- Speakertitel uit Spotify
+
+
+## 10.0.1
+- Spotify: directe update na volgende/vorige
+
+
+## 10.0
+- Spotify: speakers zelf aanzetten via eenmalige inlog (device-auth)
+- Ochtendmist alleen over de tuinen
+
+
+## 9.9.9
+- Speakerlijst als uitklapmenu
+
+
+## 9.9.8
+- Echt tabletvolume bij Spotify op de tablet (Termux:API)
+
+
+## 9.9.7
+- Energieverdeling met apparaten en basisverbruik; kleine UI-fixes
+
+
+## 9.9.6
+- Leven op de bank, bureau en in de tienerkamer; geen slapers; dakverlichting op de rand; kleine plaatsingsfouten
+
+
+## 9.9.5
+- Kat-grapjes en mijlpalen weg, straatlamp weg, camera vast in de tuinen met uitleg
+
+
+## 9.9.4
+- Camerabeeld in voortuin/achtertuin
+- ntfy: duidelijke status en bevestiging na testbericht
+
+
+## 9.9.3
+- Eufy installeren: voortgang en foutmelding, opnieuw proberen
+- Vol-scherm menu tot onderaan
+
+
+## 9.9.2
+- Spotify-speaker kiezen: duidelijke route via de Spotify-app, app kijkt zelf mee
+- Instellingen, Favorieten en Meldingen als vol scherm op de telefoon; pijltjes recht
+- Invulvelden blijven staan bij verversen; oogje bij wachtwoorden
+
+## 9.9.1
+- Containers naast de lantaarn
+
+
+## 9.9
+- Energiepagina herordend
+
+
+## 9.8
+- Spotify op Cast-speaker zelf starten
+- Containers met detail
+- Oude code opgeruimd
+
+
+## 9.7
+- Instellingen opnieuw ingedeeld
+- Kopiëren zonder https
+- Ja-knop lamp op schakelaar
+- Verborgen speakers ook uit lijst
+
+
+## 9.6
+- Instellingen in groepen (accordeon)
+- Afvalsoorten overslaan
+- ntfy testbericht
+- Openen bovenaan
+
+## 9.5
+- Volle container
+
+
+## 9.4
+- Eufy-koppeling (deurbel, camera)
+- Huis meer zoals het echte: voordeur, waskamer, keuken, lampen hal en walk-in
+- Selectierand, ramen volgen het weer
+
+
+## 9.3
+- Code opgeschoond en opgemaakt, CSS ontdubbeld
+- tvVoorstel aangezet
+- Visuele regressietest
+
+
+## 9.2
+- Kindermodus met bedtijd, Welterusten en Lezen
+
+
+## 9.1
+- Kat binnen, gamer, badstoom, schermgloed, Fugglers
+- Lamptegel in lampkleur
+- Dagring energie
+
+
+## 9.0
+- Lampje per lamp, ramen, zonnevlek, plinten
+- Rustscherm en vandaag-strook op tablet
+- Melding bij stroomuitval
+
+
+## 8.9
+- Fix muurkleuren
+- Tijdslimiet op externe verbindingen
+- Hue-opdrachten in blokjes bij zelf testen
+- Energieplan-cache, opruimen oude data
+- Diverse visuele fixes
+
+
+## 8.8
+- Termijn met warmtetarief komend jaar
+- Rapport uitgebreid
+- Leren: chips, meldingen, bevestiging, robuuster bij P1-uitval
+- Diverse tekst- en layoutfixes
+
+
+## 8.7
+- Betrouwbaarder zelf testen (storingscontrole, herhalen, marge, per model, overslaan wat zeker is)
+- Warmtetarief per periode
+
+
+## 8.6
+- Energierapport
+- Zelf testen wacht op echte nieuwe meterwaarden (fix 0 W)
+- Groepstest per kamer en alle lampen
+- Stand-by begrensd
+
+
+## 8.5
+- Stappen-venster bij leren met aftellen en eindoverzicht
+- Fix: lampen gingen na start leren meteen weer aan
+- Hele beurt opnemen bij wasmachine/vaatwasser/droger
+- Elke meting telt mee (wisselend vermogen)
+- Pop-up en push bij onbekend verbruik
+
+
+## 8.4
+- Leermodus test zelf elke lamp en (optioneel) stekker één voor één
+- Contract vergelijken, regels per apparaat, P1 zoeken, termijnmelding
+- Geen automatisch inzoomen meer bij tikken op een kamer
+- Fix: contractblad bij oude instelling, dynamische prijzen
+
+
+## 8.3
+Leermodus: alle lampen gaan uit, ook bij de voordeur (en als je wilt de slimme stekkers, behalve die van de tablet), automatiseringen pauzeren, en na afloop gaat alles terug zoals het was. De basis wordt gemeten zodra het echt rustig is (1 tot 3 minuten), met voortgang en een live meter met grafiek. Na elke meting zie je het vermogen en hoe zeker het is, met de hint om hem weer uit te zetten; aankondigen geldt 2 minuten, en na 15 minuten niets stopt het leren vanzelf. De koelkast stoort niet meer tijdens het leren. Per kamer zie je hoeveel er geleerd is, je eigen apparaten staan erbij, en de gevoeligheid is in te stellen. Herkennen: twee apparaten tegelijk, typische duur per apparaat, vergeten uit-sprongen worden opgeruimd, Weet ik niet wordt een week niet meer gevraagd. Wasmachine of droger herkend: melding met hoe laat hij klaar is en als hij klaar is. Melding als je basisverbruik stijgt. Vandaag: wat nu aan staat, een tijdlijn en kosten per apparaat. Grootste besparingen, stand-by totaal, per apparaat wanneer het aan staat, de laatste keren, kosten per uur en de kamer. Zoeken in je apparaten, uitleg Hoe leert de app, alles wissen. Afrekening: verloop van kosten en betaald per maand, uitleg waar je je termijn aanpast, een week van tevoren een melding. Warmte per dag (ook de verwachting), per kamer naar stookuren en wat één graad lager scheelt; in januari een herinnering voor de nieuwe prijzen. Het energie-icoon bovenin knippert zolang de app leert. Geleerde gegevens gaan mee in de back-up.
+
+## 8.2
+De leermodus is veel slimmer. De app meet elke seconde, kent de ruis van jouw huis, bewaart de opstartpiek en herkent sprongen pas als ze echt stabiel zijn. Zeg vooraf wat je aanzet (Ik zet nu aan: Waterkoker) en de app hoeft niets te vragen; twee keer meten maakt het zekerder, en ook stand-by en verschillende standen worden geleerd. Beurt opnemen voor wasmachine, droger en vaatwasser: duur, kWh en kosten per beurt. Alles wat de app zelf schakelt of ziet veranderen (lampen, stekkers, tv, Xbox, speakers, de pomp van de verwarming) leert hij automatisch, zonder vragen. Lampen ijken op 100, 50 en 25 procent en in kleur, ook de Kruidvat- en Govee-lampen. In het dagelijks leven herkent de app apparaten (met hoe zeker hij is, en rekening houdend met tijdstip en gezinsfase), koppelt aan en uit, telt hoe lang iets aan stond en herkent de koelkast zelf. Onbekende grote verbruikers vraagt hij overdag. Je ziet hoeveel procent van je verbruik vandaag verklaard is, je apparaten op kosten per jaar met tips, en je basisverbruik per nacht. Warmte: de app zoekt de stookgrens van jouw huis, rekent warm water apart, neemt wind en zon mee, voorspelt de komende 14 dagen en laat zien hoe goed de schatting was. De afrekening krijgt een marge. Controle P1 tegen je leverancier en meetfouten worden gemeld. Alles uit laat de voordeurlampen nu met rust. Opnieuw leren vervangt de oude meting pas als de nieuwe klaar is.
+
+## 8.1
+Energie helemaal opnieuw. Bovenaan de verwachte afrekening (bijbetalen of terug) en of je termijn past bij je verbruik. Je contract met prijzen per periode (dal en normaal apart) en vaste kosten; plak je gegevens in één keer via Energiecontract → Gegevens plakken, ze blijven alleen op je tablet. Stroom en warmte per maand. Warmte wordt per dag geschat uit de buitentemperatuur en wordt nauwkeuriger als je elke maand je GJ invult (vanaf de 1e een herinnering). Apparaten leren: zet alles uit, de app meet je basisverbruik, zet dan één apparaat tegelijk aan en geef het een naam; lampen kan de app zelf ijken. Wat je nu verbruikt, verdeeld over lampen, stekkers en overig. Verbruik per gezinsfase, en in schoolvakanties vraagt de app of er meer mensen thuis waren. Melding bij ongewoon hoog verbruik, alleen overdag. Energie-knop bovenin. Spotify: bij een speaker zonder muziek staat Spotify hier afspelen, en play gaat naar de gekozen speaker. Bij een soundbar staat tv-geluid als de tv aan is. Overloop heet weer Gang, kamers met het licht uit zijn overdag iets donkerder, de jassen hangen midden op de trap en wisselen tussen Kamer, Momenten en Muziek gaat zonder knipperen.
+
+## 8.0.2
+Bij Tablet en lampen staat niet meer hoeveel minuten de app draait, maar gewoon Werkt goed (met de batterij als die bekend is). Alleen vlak na een herstart zie je dat, met de reden erbij.
+
+## 8.0
+Grote doorlichting in drie rondes. Eigen nette vensters in plaats van de grijze iPhone-popups. Bij Automatisch een tijdlijn Vandaag nog. Gepland kun je een kwartier uitstellen. Veeg een melding naar links om hem weg te halen. Na Ik ga weg hoor je of er nog een raam open staat of een stekker veel trekt. Bij Kamers zie je op welke verdieping elke kamer zit, zodat je de twee overlopen uit elkaar houdt. Muziek toont bewegende balkjes als een speaker speelt. Energie: lege dagen als stippellijn, piekverbruik bij de uurgrafiek en een legenda voor de kleuren in het huis. In het huis: warmte boven de radiator als de verwarming brandt, een nachtlampje bij de kinderen, 's nachts de kat in haar mand, de lantaarn in de achtertuin gloeit als daar licht brandt en de fietsen zijn weg in de vakantiemodus. Namen van tuin, hal en overlopen beter leesbaar overdag. Grotere tekst als optie. Onder de motorkap: bestanden worden veilig opgeslagen (geen kapotte bestanden bij stroomuitval), fouten worden bijgehouden voor Diagnose, geheugengebruik per uur, de reden van de laatste herstart, een rem op te veel opdrachten tegelijk en de verbinding herstelt zichzelf steeds rustiger.
+
+## 7.9.3
+Branden de lampen bij de voordeur, dan zie je dat nu ook overdag goed: oranje gloed, een lichtbundel en een lichtplek op het pad.
+
+## 7.9.2
+App bijwerken staat nu onderaan bij Instellingen. Automatisch installeren en wanneer dat gebeurt (meteen of na twee dagen) zitten onder Geavanceerd, want daar kijk je zelden naar.
+
+## 7.9.1
+Licht bij donker: de Smart Life-lampen bij de voordeur gaan elke dag vanzelf aan als het donker wordt en om 23:30 uit, en 's ochtends om 07:00 aan tot de zon op is (alleen als het dan nog donker is). De tijden van zonsopkomst en -ondergang zijn die van de dag zelf in Almere, dus het schuift mee met de seizoenen. Ze gaan altijd aan in warm wit. Tijden en lampen pas je aan bij Instellingen en kamers. De lantaarns bij de voordeur in de tekening branden nu als die echte lampen branden.
+
+## 7.9
+Opgelost: na in- en uitzoomen zakten de kamernamen en lampjes halverwege de kamers (een oude fout sinds de kijkdoos); ook de kerstboom kon na inzoomen op de verkeerde plek staan. De avond voor de ophaaldag staat er een knipperende container in de voortuin, in de kleur van de bak. Meer detail in huis: een thermostaat die oranje kleurt, een klok met de echte tijd, een kalender in het kantoor, fotolijstjes op de overloop, een boekenplank, een speaker die meetrilt, standbylampjes, bloeiende kruiden, kussens per seizoen, en een robotstofzuiger als je die hebt. Feestdagen: een schoen bij de deur in de Sinterklaastijd, een kerstster, oranje vlaggetjes bij EK en WK, een bloemetje op moeder- en vaderdag, schooltassen bij de deur en een kaarsje op 4 mei. Buiten: mezen in de winter, een eekhoorn in de herfst, een egel op zomeravonden, vlinders, een BBQ op warme avonden, fietsen, een straatlantaarn, hagel, noorderlicht als het zichtbaar kan zijn, een supermaan en wolken die met de wind meedrijven. De tuinset staat 's winters binnen. Inrichten: per kamer de muurkleur, breedte en plek kiezen en meubels verbergen; eigen icoontjes; een moment maken van hoe het nu is; eigen kleuren bewaren; lang drukken op aan/uit geeft de vorige kleur; dubbeltik op Alles uit zet terug wat er brandde; sneltoetsen. Muziek: nummer zoeken, de wachtrij zien, volume per speaker, een lichtshow, een maximum volume in de kinderkamers, een wekker die zachtjes harder wordt, slaapmuziek die uitfadet en 's avonds een andere afspeellijst. Energie: vergelijking met een gemiddeld huishouden en CO2, gas, je voorschot, verbruik per uur als je op een dag tikt, en exporteren naar een spreadsheet. Meldingen: later herinneren, een dagelijkse samenvatting via ntfy, vochtig of koud in huis, tablet te warm, Hue-update, lege batterijen, een lamp die vaak wegvalt, negatieve stroomprijs, en hoe lang een stroomstoring duurde. Gezin: briefjes, een boodschappenlijst, klusjes met sterren, aftellen, en per nacht wie er slaapt. Een kinderslot, een eigen startpagina, de kat spint als je erop tikt, confetti bij mijlpalen en op verjaardagen (met liedje). Updates zijn ruim drie keer kleiner, de app test zichzelf na een update, je kunt terug naar de vorige versie, en kiezen om pas na twee dagen automatisch te installeren.
+
+## 7.8
+Je afvalkalender haalt de ophaaldagen nu zelf op uit Almere Afval: vul bij Instellingen je postcode en huisnummer in, dan krijg je de avond ervoor een melding. Pushmeldingen via de gratis app ntfy, ook als de app dicht is (met een geheim onderwerp, stil tussen 23 en 7 uur). Kun je de tablet even niet bereiken, dan bewaart de app je opdrachten en stuurt ze alsnog zodra hij terug is. De app start eens per week 's nachts vers op, de batterij van de tablet kan met een slimme stekker tussen 40 en 80% blijven, en met Probleem melden verzamel je in één tik wat nodig is om iets uit te zoeken (zonder geheimen). Het logboek is te doorzoeken en te filteren per persoon. Bij App bijwerken zie je wat er nieuw is vóór je installeert, en je kunt een update eerst laten proefdraaien. Weergave: vloeiende overgangen tussen tabbladen, meer diepte als je inzoomt, het paneel kleurt licht mee met de gekozen kamer, lampjes gloeien op bij aan, en de hele app gaat rustig van dag naar nacht. Op een tablet in liggende stand staat het huis links en de bediening rechts; met ?tablet achter het adres krijg je een grote klok. Kleine telefoons krijgen een compactere weergave. Nieuw: kleurenblind-vriendelijke kleuren, een fotomodus en een rijker jaaroverzicht. Het welkomstscherm past zich aan het seizoen aan, met sneeuw in december. Met een certificaat op de tablet werkt de app ook via https en opent hij dan ook als de tablet even weg is.
+
+## 7.7
+Bediening: bovenaan zie je wat je op dit uur meestal doet, met één tik. In Momenten staan Langzaam uit (5 tot 30 minuten), Kinderen naar bed en Slapen; geplande acties zie je eronder en kun je schrappen. Lang drukken op een moment: start hem over 10, 20, 30 of 60 minuten, of zet hem als eigen icoon op je beginscherm. Met twee vingers omhoog of omlaag over het huis dim je alle lampen die branden. In de popup van een kamer: licht kopiëren naar meerdere kamers en kleuren uit een foto halen. Snel naar links vegen over een tegel zet hem uit. Goedenacht laat de overloop nog tien minuten zacht aan. Instellingen: licht dat de dag volgt, een nachtlampje (tussen 0 en 6 uur gaat licht zacht aan), wakker worden met licht, grotere tekst, het patroon van de kerstboomlichtjes, je kamers een eigen naam en volgorde geven, een afvalkalender en een overzicht van je gewoontes. Slim: tv aan in de avond stelt Film kijken voor, tv uit na 23 uur stelt voor ook het licht uit te doen. Bij een open raam kun je de verwarming met één tik 30 minuten uitzetten. Meldingen bij vorst, storm en een vergeten kerstboom. Op de verjaardag krijgt de kamer van de jarige feestlicht. Elke lamp telt zijn branduren. Bij Energie: de goedkoopste uren (dynamisch contract), wat stekkers nu verbruiken, water als je een watermeter hebt, en een maandrapport met een doel. De stroomprijs van nu en de gevoelstemperatuur staan in de kopregel. Na een dag weg zie je wat je hebt gemist, en het weekoverzicht laat zien wie wat bediende. Het logboek bij Meldingen stond soms dubbel; dat is opgelost.
+
+## 7.6
+Er wonen nu poppetjes in huis: ze dansen in de kamer waar muziek speelt, zitten op de bank als de tv aan is, staan te koken, werken in het kantoor, hangen de was op en liggen 's nachts te slapen (niet in een kamer die deze week op leeg staat). de tienerkamer speelt basketbal, de tienerkamer zit met haar Fuggler, de drieling bouwt een torentje. Overdag veegt er af en toe iemand de voortuin, bij sneeuw gooien de kinderen sneeuwballen, en op kerstavond loopt de Kerstman over het dak (op pakjesavond Sinterklaas). Uit te zetten bij Instellingen. De planten zijn echte planten: een vijg en monstera in de woonkamer, een vrouwentong in de slaapkamer, kruiden in de keuken, struikjes en een bladerheg in de tuin. Muzieknoten zweven weer omhoog in de kamer waar muziek speelt. Er komen verschillende buurkatten langs. Knijpen om in te zoomen volgt je vingers nu direct en klikt soepel vast op de kamer. Sfeer: kaarslichtgloed als de woonkamer gedimd is, zonlicht dat over de vloer schuift, maanlicht in donkere kamers, de maan staat waar hij echt staat, sterrenbeelden, 's avonds het weer van morgen, druppels uit de dakgoot na een bui, lantaarns die 's avonds branden, planten die meewaaien bij wind, rijp bij vorst, tocht bij een open raam, een beslagen badkamerspiegel en de albumhoes op de tv. De kerstboomlichtjes kleuren mee met de koof.
+
+## 7.5
+Het huis leeft meer: elke lamp gloeit in zijn eigen kleur, de koof is een lichtlijn en de bollamp staat naast de tv (tik erop om ze aan of uit te zetten). De zon geeft het huis een schaduw die meedraait, wolken trekken schaduwen over het dak, de schemering kleurt het huis langzaam, en de rook wordt dikker als de verwarming hard werkt. Bij licht bewolkt zie je nu zon én wolken. Nieuw in de lucht: een vallende ster, een regenboog na een bui, ochtendmist, bliksem bij onweer en ijspegels bij vorst. Sneeuwpop bij sneeuw, paaseieren, Koningsdag-vlaggetjes, een pompoen met Halloween, cadeautjes onder de boom en een taart op een verjaardag. Kleden, plinten, lichtschakelaars die omklappen, en speelgoed van de drieling dat elke dag ergens anders ligt. De jassen hangen aan de trapkast, de kerstlampjes liggen netjes op de dakrand en de schoorsteen staat weer op het dak. Bediening: lang drukken op een kamer en omhoog of omlaag schuiven dimt, naar een andere kamer slepen kopieert het licht, drie keer tikken zet de hele verdieping aan of uit, knijpen zoomt in en uit. In de popup snelle knoppen 20, 50 en 100% en een kleurstrook voor elke kleur. Vegen tussen Momenten en Muziek, naar beneden trekken om te verversen, en desgewenst schudden voor alles uit. Een nachtscherm tussen 23 en 6 uur. Slim: binnen- en buitentemperatuur in de kopregel, de hele dag in één blik bij Waar brandt licht, een aftelling naar de volgende verjaardag, deze week tegen vorige week bij Energie, en per kamer wat het licht deze maand kost. Zet een kamer op 'Deze week niemand hier' en momenten en regels laten het licht daar uit. Momenten gaan 's avonds laat zachter aan. Een melding als er overdag lang licht brandt, en bij de verwarming zie je wanneer hij op temperatuur is. Een afspeellijst kan een moment starten. Spotify onthoudt je gekozen speaker en speelt niet meer per ongeluk op de tv; speakers die je niet gebruikt kun je verbergen. Betrouwbaarder: een waakhond herstart de server als hij vastloopt, een update die niet goed opstart wordt automatisch teruggedraaid, en je krijgt een melding als een koppeling langer dan een dag niet werkt. Bij geen verbinding verschijnt een balk met uitleg, en zodra hij terug is zie je dat alles weer bij is. Geen witte flits meer bij het openen.
+
+## 7.4
+Seizoenen in de tuin: bloemen in de voortuin in de lente, vuurvliegjes op zomeravonden, vallende bladeren en hoopjes blad in de herfst. Bij regen liggen er plassen met kringetjes en glimmen de tegels. De kat komt af en toe in de voortuin zitten, rekt zich uit, valt in slaap en loopt weer weg; soms loopt hij over de schutting van de achtertuin. Met oud en nieuw is er vuurwerk boven het huis, en op een verjaardag hangen er ballonnen aan de voordeur. Draait de wasmachine, dan tuimelt de was in de trommel; staat de kookplaat aan, dan dampt er een pannetje op het fornuis. Het ochtend- en avondrood is feller en rozer.
+
+## 7.3.3
+Af en toe komt er een roodborstje aanvliegen dat even op de nok van het dak gaat zitten, rondkijkt, pikt en weer wegvliegt (overdag en als het droog is). De schoorsteen staat weer netjes op het dak in plaats van half buiten beeld.
+
+## 7.3.2
+De zolder heeft een eigen naam. De voortuin loopt door tot net voorbij de voordeur, met het tuinpad, de lantaarns en de brievenbus vlak voor de deur.
+
+## 7.3.1
+Vogels vliegen niet meer in een rechte lijn: de zwerm gaat een beetje op en neer en elke vogel dobbert op zijn eigen ritme. Het vliegtuig klimt rustig in een flauwe bocht. Ze komen elke keer op een iets andere hoogte langs.
+
+## 7.3
+Dimmen zie je direct in het huis: de lichtbundel en de gloed worden groter of kleiner terwijl je schuift. Meubels werpen een zachte schaduw op de vloer als het licht aan is. Speelt er muziek, dan komen er geluidsgolven uit de speaker. Staat de tv aan, dan wisselt het licht in de kamer van kleur zoals bij een echte film. Nieuw bij Instellingen: Diepte bij kantelen. Kantel je telefoon en de kijkdoos beweegt een beetje mee. Updates zijn nu ondertekend. De tablet installeert alleen vanzelf een update met een geldige handtekening; anders vraagt hij eerst om bevestiging met je beheercode. In de hal hangt een kapstok met jassen en in de waskamer een droogrek met was.
+
+## 7.2.3
+Kantoor: bureau met poten, toetsenbord en een bureaustoel. Keuken: echte stoelen in plaats van blokken. Drieling: een trapje aan het stapelbed. Veiliger: de plek waar de app updates vandaan haalt kan alleen nog met de beheercode worden gewijzigd. Na herhaaldelijk een foute code duurt de pauze steeds langer. Een nieuwe beheercode heeft minstens 6 cijfers. Opgeruimd: oude code die niet meer gebruikt werd, is weggehaald.
+
+## 7.2.2
+Bedden hebben nu een hoofdeinde, pootjes, een matras, een dekbed met omgeslagen rand en kussens: blauwgrijs in de slaapkamer, lila in de tienerkamer (met een Fuggler), blauw met oranje in de tienerkamer. De bank in de woonkamer heeft een rugleuning, armleuningen, zitkussens en twee sierkussens. Planten en andere ronde dingen zijn weer rond in plaats van doosjes. Meubels in donkere kamers zijn 's avonds iets beter te zien. Inzoomen en uitzoomen op een kamer gaat vloeiender: zachtere beweging en het huis wordt tijdens het zoomen niet meer opnieuw getekend.
+
+## 7.2.1
+Start je de app op de tablet terwijl hij al draait, dan stopt de tweede kopie nu meteen met een duidelijke melding, in plaats van half door te draaien en steeds foutmeldingen te geven.
+
+## 7.2
+Het huis is nu een kijkdoos: elke kamer heeft een plafond, zijwanden en een vloer in perspectief, en meubels hebben een boven- en zijkant. Elke kamer heeft een eigen materiaal: houten vloeren, tegels in de badkamer, keuken, waskamer en hal, zacht tapijt in de slaapkamers, behang in de tienerkamer, de tienerkamer en de drieling, en balken op zolder. Licht speelt de hoofdrol: lampen geven een lichtvlek op de vloer en een gloed op wanden en plafond, en licht lekt naar de buurkamer. De voordeur is plat en staat vooraan in de hal; trappen en dingen aan de muur blijven plat. Het huis heeft een zachte schaduw eronder. De gloed rond de kerstboom is zachter.
+
+## 7.1.4
+Ingezoomd op een kamer blijven namen en temperaturen op hun gewone grootte. Op een kleine iPhone worden lange kamernamen iets kleiner in plaats van afgekapt. Regels staan netjes onder elkaar: eerst wat er gebeurt, daaronder wanneer. Teksten lopen natuurlijker, zoals 'de woonkamer' en 'de kamer van de tienerkamer', en 'De temperatuur in de woonkamer zakt snel'. Tijdlijn zegt '2 uur licht vandaag' in plaats van '2 u 0 min'. Het jaaroverzicht staat netjes uitgelijnd. De velden voor de beheercode waren te plat. Bij een muziektimer staat nu 'stopt over' in plaats van 'gaat uit over'. Overdag zijn de tijdlijn en de waarschuwing 'zonder stroom' beter te zien.
+
+## 7.1.3
+Overdag (lichte weergave) hebben knoppen, tegels en het sluitkruisje weer zichtbare randen, en is de achtergrond onder korte pagina's niet meer donker. Bij Favorieten staat Aanpassen niet meer onder het sluitkruisje. Namen van kamers blijven leesbaar boven het hek en de trap. De Lampen-tegel zegt nu hoeveel lampen geen stroom hebben, in plaats van een los oranje stipje. Bij momenten en regels staan lampen per kamer gegroepeerd, zodat lange namen niet meer worden afgekapt. Het voorstel bij Favorieten zegt niet meer twee keer Goedemorgen. Vakantiemodus: lampen die hij aanzette gaan ook na een herstart weer uit, en het logboek toont kamernamen. Energie: verbruik rond middernacht telt mee. Govee: één lamp die niet antwoordt, houdt de andere niet meer op.
+
+## 7.1.2
+Timers (uit over 30 minuten) blijven gelden als de tablet herstart of bijwerkt. Een regel wordt na een herstart niet nog een keer uitgevoerd. Zet iemand een lamp aan met de wandschakelaar, dan zet de app hem niet meer uit alsof er een stroomstoring was; dat gebeurt alleen nog als veel lampen tegelijk terugkomen. De melding 'staat er een raam open' werkt nu ook als de temperatuur geleidelijk zakt. Weggetikte meldingen over een raam, een leeg huis of de tablet-batterij blijven weg. De melding 'niemand thuis, verwarming aan' komt niet meer als er iemand thuis is (tv, muziek of de app open). Badkamer-vloerverwarming volgt de stappen en grenzen van de thermostaat zelf en gaat tot 35°. De timer verschijnt alleen bij lampen en stekkers die aan staan. Is de Hue Bridge niet bereikbaar, dan wordt het huis grijzer, zodat je ziet dat de lampen misschien niet kloppen.
+
+## 7.1.1
+Lampen gaan weer aan op hun laatste helderheid en kleur. Sinds 7.0 kwamen lampen die via de app uit waren gezet soms op de laagste stand terug: dat kwam door een fout in Hue bij zacht uitzetten. Uitzetten gaat nu direct, aanzetten nog steeds zacht.
+
+## 7.1
+Rustiger uiterlijk: het huis is de blikvanger, de rest is stiller. Bovenin staat nu gewoon de datum en het weer in een zin. Aan-tegels gloeien zachter in de kleur van de lamp. Alle keuzeknoppen (week, maand, jaar en de instellingen) hebben dezelfde stijl als de tabbladen. Teksten bij kant-en-klare regels en het ochtendoverzicht zijn duidelijker. Staafjes in het energie-overzicht worden niet meer extreem breed.
+
+## 7.0
+Tik op een kamer en het huis zoomt erop in, dubbeltik zet de hele kamer aan of uit. Lampen gaan zacht aan en uit. De lucht kleurt mee met de dag, met regen, sneeuw, mist en storm op het huis, en 's avonds een warmere sfeer. Nieuw: timer op een lamp, slaaptimer voor muziek, goedenacht-check, ochtendoverzicht, zoeken bij de ster, 'waar brandt licht' via de regel bovenin. Momenten met Spotify-afspeellijst, wekker met muziek, feestdag-momenten, bioscoop- en schemerstand. Regels op een apparaat, alleen als het donker is, daarna weer uit en een andere tijd in het weekend. Energie per week, maand en jaar, stroomprijs per uur met het goedkoopste blok, en wat er aanging bij een piek. Badkamer-vloerverwarming via Smart Life, schema van vandaag bij Tado, melding bij een open raam. Lampen sleep je in een groep, scènes zitten achter het palet. Kleur-thema, klikgeluid, de kat heeft een naam, tablet-gezondheid, herstel na stroomstoring, nachtelijke back-up op de tablet, jouw jaar in licht en een klokje voor de tablet op /klok.
+
+## 6.5
+Pagina's van de ster, bel en het tandwiel sluit je met een rond kruisje rechtsboven. Na een update ververst de app zichzelf op elke telefoon, ook als hij openstaat.
+
+## 6.4
+Trappen lopen door tot in het plafond. Luxere keuken met donkere greeploze kasten, gouden grepen, marmeren blad, inbouwkoelkast en -oven en een open plank. Slinger in de tienerkamer weg. Temperaturen in het huis rustiger van kleur.
+
+## 6.3
+Bij het scrollen schuift bovenin een compacte balk in beeld met Thuis, de stand van het huis en de ster, bel en het tandwiel, zodat je die altijd bij de hand hebt.
+
+## 6.2
+Bij de ster, bel en het tandwiel staat geen tabbalk meer maar een terug-knop. Echte trappen met leuning in hal en overloop. Driedubbel stapelbed bij de drieling (roze bovenop). Basketbalring iets lager, overloop iets breder zodat de naam past. Meubels in de juiste verhoudingen (keuken, waskamer, badkamer, zolder, de tienerkamer) en een lichtslinger in de tienerkamer. Af en toe loopt er een katje door de voortuin.
+
+## 6.1
+Walk-in rechts naast de slaapkamer. Geen krans meer binnen: met kerst lichtjes in de heg van de voortuin. Achtertuin betegeld met schutting en planten in potten. Code opgeschoond (ongebruikte onderdelen weg).
+
+## 6.0
+Grote opruimronde: minder tekst en ruis, rustigere knoppen, momenten met iconen, nette speakernamen. Energie opnieuw: één groot getal, een grafiek per week of maand en vergelijking met de periode ervoor, plus sluipverbruik. Onderweg gebruiken via Tailscale (Instellingen → Onderweg gebruiken). Automatiseringen: als een apparaat aan- of uitgaat, alleen als het donker is, en daarna weer uit. Voortuin en achtertuin opnieuw, voordeur met krans in de hal, walk-in vast aan de slaapkamer, nieuwe walk-in en badkamer, vlammetje als de verwarming brandt, duidelijker uitklappen bij Instellingen, ramen weg.
+
+## 5.3.6
+Groepen tonen alleen nog een aantal als een deel van de lampen brandt.
+
+## 5.3.4
+Zolder ingericht: bed, nachtkastje, tv en bureau.
+
+## 5.3.3
+Geen overbodig woordje uit meer naast de dimbalk.
+
+## 5.3.2
+Groot paneel loopt door tot onderaan het scherm. Terugschuiven volgt je vinger.
+
+## 5.3.1
+Overal plafondlampen in plaats van hanglampen. Keuken met koelkast, aanrecht, oven en kastjes; waskamer met wasmachine, droger, wasmand en een plank. De tweede tienerkamer opgeruimd. Naam van de logeerkamer weer zichtbaar.
+
+## 5.3
+Versiegeschiedenis in de app: Instellingen → App bijwerken → Wat is er veranderd.
+
+## 5.2.4
+Welkomstscherm toont de datum en daarna hoe je huis erbij staat (lampen aan, temperatuur, meldingen).
+
+## 5.2.3
+Kerstboom met ballen en slinger. Lampen zijn ook zichtbaar als ze uit staan. Boven heet het nu Overloop.
+
+## 5.2.2
+Basketbalring in de tienerkamer hangt hoger.
+
+## 5.2.1
+De tweede tienerkamer past bij 12 jaar: bureau, laptop, lichtslinger en poster.
+
+## 5.2
+Rijkere kleuren zonder harde randen. Zon met stralen, maan met kraters in de echte stand, af en toe vogels of een vliegtuig. Spulletjes in de kinderkamers, plafondlampen in hal en gang, ledstrip op zolder. Bij Smart Life en Govee kies je wat erin zit (kerstboom of ledstrip).
+
+## 5.1.1
+Schoorsteen staat vast op het dak.
+
+## 5.1
+Warm poppenhuis: lichtbundels, houten vloeren, dakpannen, sterren en rook uit de schoorsteen. Verwarming bedienen (+, −, uit, schema). Bijwerken in één klik. Ster bovenin.
+
+## 5.0.3
+Lang drukken geeft geen Kopieer/Zoek op-menu meer.
+
+## 5.0.2
+Bewegend welkomstscherm, grotere knoppen, duidelijkere teksten, geen ramen in badkamer en gangen.
+
+## 5.0.1
+Mislukt een update, dan kun je opnieuw downloaden.
+
+## 5.0
+Welkom per telefoon, logboek (wie deed wat), Muziek-tab, Energie onder Instellingen, lang drukken op Lampen en groepen, vegen om te dimmen en van kamer te wisselen, ongedaan maken, echte lichtkleuren en zonsondergang.
+
+## 4.5.1
+Alles aan/uit reageert meteen.
+
+## 4.5
+Direct bijwerken, nieuwe iconen, laadscherm, back-up, vakantiemodus en Xbox.
+
+## 4.4
+Vinger op een lamp: snel dimmen en kleur kiezen.
+
+## 4.3
+Meldingen en instellingen rechtsboven.
+
+## 4.2
+Soepeler tekenen, logbestand begrensd.
+
+## 4.1
+Iedere telefoon eigen favorieten; invulvelden blijven staan; echt tandwiel-icoon.
+
+## 4.0
+P1-meter, Spotify en beveiliging met beheercode.
+
+## 3.9
+Na elke update zie je wat er nieuw is; updates komen sneller binnen.
+
+## 3.8
+Automatisch bijwerken via GitHub.
