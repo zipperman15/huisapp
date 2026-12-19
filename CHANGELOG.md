@@ -1,5 +1,9 @@
 # Huis-app — wat is er veranderd
 
+## 10.14
+- Robotstofzuiger (Roborock) bedienen via de Roborock-cloud (MQTT): start, pauze, dock, per kamer zuigen, zuigkracht, zoek mij.
+- Status live tijdens het zuigen (stand, batterij, m², foutmelding in gewone taal).
+
 ## 10.13
 - Huis-app op de tv (`/tv`): grote pagina, bediening met de pijltjes en OK: momenten, kamers, muziek, Alles uit.
 - Deurbel op de tv: wordt er aangebeld terwijl de tv aan staat, dan opent de tv 30 seconden het beeld van de deurbel.
