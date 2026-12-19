@@ -1,5 +1,12 @@
 # Huis-app — wat is er veranderd
 
+## 10.27
+- Uurgrafiek (/api/p1uur, 10 s-gemiddelden + maxima, piek met tijd, scrubben).
+- Temperatuur per kamer vandaag (/api/temps, elke 10 min).
+- Muziekpagina kleurt mee met de hoes. Iconen in de snelknoppen bovenin.
+- Stappen vanzelf afgevinkt (extra.gezien: tv, tvbel, gast, robot); voortgang en lijst Gedaan.
+- Jaaroverzicht wacht tot je niets aantikt; 0 verjaardagen niet meer getoond.
+
 ## 10.26
 - Moment-voorbeeld in de tekening (lang drukken › Laat zien in het huis).
 - Tv-pagina: camerabeeld rechtsonder na Eufy-gebeurtenis (45 s), stroomkosten vandaag.
