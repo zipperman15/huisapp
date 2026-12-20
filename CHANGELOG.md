@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.37
+- Uitklapbare Stap voor stap bij SmartThings (stap 1 en 2) en hOn.
+
 ## 10.36
 - Eufy: bibVersie/kanBijwerken in stand; installeer eufy-security-client@4 (Node ≥24) of @3.8; automatisch één keer bij 'API response data is missing'; oude client sluiten voor herstart.
 - P1: ip niet meer wissen na een gemiste meting (na herstart gebeurde dat direct); zoeken elke 5 min.
