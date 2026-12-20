@@ -1,5 +1,10 @@
 # Huis-app — wat is er veranderd
 
+## 10.36
+- Eufy: bibVersie/kanBijwerken in stand; installeer eufy-security-client@4 (Node ≥24) of @3.8; automatisch één keer bij 'API response data is missing'; oude client sluiten voor herstart.
+- P1: ip niet meer wissen na een gemiste meting (na herstart gebeurde dat direct); zoeken elke 5 min.
+- mkstatus: innerText-regels met ' · ' samenvoegen.
+
 ## 10.35
 - smartthings.js: PAT → API_ONLY-app (POST /v1/apps) → OAuth authorization_code (redirect httpbin.org/get, code plakken) → refresh elke dag. Oven: op temperatuur/klaar; koelkast: deur >2,5 min open.
 - hon.js: Salesforce-login zoals pyhOn (account2.hon-smarthome.com, aura login), alleen refresh token bewaard; /commands/v1/appliance + context; bericht als was/droger klaar.
