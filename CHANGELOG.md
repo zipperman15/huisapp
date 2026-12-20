@@ -1,5 +1,10 @@
 # Huis-app — wat is er veranderd
 
+## 10.35
+- smartthings.js: PAT → API_ONLY-app (POST /v1/apps) → OAuth authorization_code (redirect httpbin.org/get, code plakken) → refresh elke dag. Oven: op temperatuur/klaar; koelkast: deur >2,5 min open.
+- hon.js: Salesforce-login zoals pyhOn (account2.hon-smarthome.com, aura login), alleen refresh token bewaard; /commands/v1/appliance + context; bericht als was/droger klaar.
+- Beide veilig geladen (leeg-stand als bestand ontbreekt), /api/smartthings en /api/hon zijn GEVOELIG.
+
 ## 10.34
 - Q7: kamers via service.get_map_list + service.upload_by_mapid (protocol 300/301, base64 → AES-ECB met sleutel uit sn+model → hex → zlib → protobuf veld 12). dps 121 = werkstand; foutcodes ≥2000 zijn meldingen. kamersFout zichtbaar.
 - Eufy: ruwe reden bij inlogfout.
