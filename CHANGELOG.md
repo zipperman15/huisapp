@@ -1,5 +1,10 @@
 # Huis-app — wat is er veranderd
 
+## 10.29
+- Fix: oude [data-contract]-handler kaapte de knop Energiecontract en zette S.inst.contract='1' (alleen lokaal; server negeert strings). Contractvenster opent een tick later.
+- Nog in te vullen (contract, voorschot, warmte, afvaladres, beheercode, ntfy) in Meldingen.
+- Batterijenoverzicht (/api/batterijen), lamp valt vaak weg, ventileren-push, nachtpad 5% warm, kosten per moment, apparaten deze maand, nachtverbruik-melding.
+
 ## 10.28
 - Smart Life-thermostaat zonder kamernaam → badkamer (was standaard woonkamer); magnum/douche → bad. Kerstster weg.
 
