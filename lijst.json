@@ -1,14 +1,14 @@
 {
 "huisapp": true,
-"versie": "10.47",
+"versie": "10.48",
 "bestanden": {
 "server.js": {
-"sha": "7cd235ba8b9a7df7b27d0c83ac5de1dde927127611e7e39c95624c1141b263e0",
+"sha": "b3ef6308ed263b09f686a1d4005e181b23df025ae4deb404ae131657ed66f3ee",
 "grootte": 295306
 },
 "index.html": {
-"sha": "a879b489501e5e0583eecb8f1a30444f57acd9d0113cc5f4c5e38488cfa6a352",
-"grootte": 1116329
+"sha": "288e24e67a70f3d26c4de0b6f7062faf4f60931485d30f86f8ef26cf5594390e",
+"grootte": 1117121
 },
 "leer.js": {
 "sha": "ff829e64f5b682d116ed8470541b49b68f9bc41e3062fda7219ceccd4b8a6ef4",

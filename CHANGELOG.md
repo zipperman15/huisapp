@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.48
+- binnenBeeld houdt rekening met safe-area-inset-top/bottom (beginscherm-app op iPhone).
+
 ## 10.47
 - deco.js: valt terug op de gewone Deco-login (/cgi-bin/luci/;stok=/login?form=keys/auth/login, sysauth-koekje, h=md5(admin+ww)) als de E4R-handdruk niet antwoordt. Getest tegen een nagebouwde Deco van beide soorten.
 
