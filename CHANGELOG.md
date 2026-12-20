@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.49
+- deco.js luci: Content-Type application/json zoals tplinkrouterc6u; foutcode van de login in de melding.
+
 ## 10.48
 - binnenBeeld houdt rekening met safe-area-inset-top/bottom (beginscherm-app op iPhone).
 
