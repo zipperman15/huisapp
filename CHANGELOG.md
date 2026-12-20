@@ -1,5 +1,9 @@
 # Huis-app — wat is er veranderd
 
+## 10.46
+- SmartThings verwijderd (Samsung eist betaald ontwikkelaarsplan voor API_ONLY-apps); smartthings.js/.json worden bij start gewist.
+- binnenBeeld(): kopmenu en robot-kamerkeuze altijd binnen het scherm.
+
 ## 10.45
 - roborock.js: require('zlib') ontbrak (unit-test in node -e had zlib als REPL-global en miste het). Alle modules gecontroleerd op ontbrekende imports.
 

@@ -1,14 +1,14 @@
 {
 "huisapp": true,
-"versie": "10.45",
+"versie": "10.46",
 "bestanden": {
 "server.js": {
-"sha": "38fc497cc6aa8f7b7e4fcafb8887d326e2d2e65f284a62c18382d38b9f6b9adc",
-"grootte": 295938
+"sha": "66dda6e5e18a1ca57288eeb641744907dc1900e98dfbf2ee72d9012e5f698ba1",
+"grootte": 295306
 },
 "index.html": {
-"sha": "c23681a820901bb7626cc64109f3facffed83ecc407551b47a343651659ee668",
-"grootte": 1121269
+"sha": "640ba15862f6da7e74e36acc19b642b540822fb6d04756a859a27bc36270ac90",
+"grootte": 1116068
 },
 "leer.js": {
 "sha": "ff829e64f5b682d116ed8470541b49b68f9bc41e3062fda7219ceccd4b8a6ef4",
@@ -77,10 +77,6 @@
 "roborock.js": {
 "sha": "8100ca55bcdcfa54a58ea487432a21bfa30126dcdd0fa6e4906b9551d27603be",
 "grootte": 32596
-},
-"smartthings.js": {
-"sha": "e33c4a4b009e5fea1a893f3f035080a8283722cb10fbb091d6acd2695512f1db",
-"grootte": 9830
 },
 "hon.js": {
 "sha": "a8462750f4f39a4b8de8fb771edc730123278871b8c3ae64b1848c4389fb9093",
