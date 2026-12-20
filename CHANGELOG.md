@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.30
+- GET /api/contractbackups en POST /api/contractterug: contract (en leeg voorschot) terugzetten uit de nachtelijke back-ups. Contractvenster toont het aanbod als het contract leeg is.
+
 ## 10.29
 - Fix: oude [data-contract]-handler kaapte de knop Energiecontract en zette S.inst.contract='1' (alleen lokaal; server negeert strings). Contractvenster opent een tick later.
 - Nog in te vullen (contract, voorschot, warmte, afvaladres, beheercode, ntfy) in Meldingen.
