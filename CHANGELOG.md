@@ -1,5 +1,9 @@
 # Huis-app — wat is er veranderd
 
+## 10.43
+- teDoenBlad: inTeVullen + update-stappen samen, knop Doen (DOEN_GA / data-instellen); kaart telt beide. Nieuwe live-stappen eufy en robotkamers.
+- SmartThings 403 op /v1/apps: uitleg dat Samsung een betaald ontwikkelaarsplan eist.
+
 ## 10.42
 - deco.js: lokale E4R-login (code=7/16, RSA PKCS1 + AES-CBC, zoals tplinkrouterc6u), client_list en gastnetwerk; telefoons kiezen; Afwezig automatisch (10 min). deco.json mode 600, /api/deco GEVOELIG. Getest tegen een nagebouwde Deco.
 - Plattegrond gebruikt inst.lampHoogte als soort; keuze in plattegrond schrijft lampHoogte terug.
