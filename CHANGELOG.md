@@ -1,5 +1,11 @@
 # Huis-app — wat is er veranderd
 
+## 10.41
+- Kop: energie + tandwiel → menuknop (#kopmenu) met popover; minikop data-mk=menu; fix: klik via minikop sloot het menu meteen weer.
+- Robot-icoon (zijaanzicht). Lamphoogte: inst.lampHoogte (+ hoogteGok uit Hue-archetype/naam), eenmalig blad + kaart bij Nog in te vullen.
+- Eufy code/captcha-veld leeg na versturen. SmartThings/hOn: koppelfouten in stand.fout.
+- Tests: klikproef/klik7 via menu.
+
 ## 10.40
 - Ramen (raamHtml) alleen met inst.ramen === true; schakelaar bij Weergave en thema's.
 
