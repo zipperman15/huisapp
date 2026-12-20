@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.28
+- Smart Life-thermostaat zonder kamernaam → badkamer (was standaard woonkamer); magnum/douche → bad. Kerstster weg.
+
 ## 10.27
 - Uurgrafiek (/api/p1uur, 10 s-gemiddelden + maxima, piek met tijd, scrubben).
 - Temperatuur per kamer vandaag (/api/temps, elke 10 min).
