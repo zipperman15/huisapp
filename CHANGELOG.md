@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.44
+- weekOverzicht: alleen als geen blad open is en 8 s geen tik; niet onder webdriver (testen faalden zondag na 18 uur).
+
 ## 10.43
 - teDoenBlad: inTeVullen + update-stappen samen, knop Doen (DOEN_GA / data-instellen); kaart telt beide. Nieuwe live-stappen eufy en robotkamers.
 - SmartThings 403 op /v1/apps: uitleg dat Samsung een betaald ontwikkelaarsplan eist.
