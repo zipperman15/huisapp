@@ -1,5 +1,12 @@
 # Huis-app — wat is er veranderd
 
+## 10.39
+- Stofzuiger-knop in de kop (54-robot.js): tik = robotBlad, vasthouden 420 ms = kamerkeuze, loslaten op kamer = start.
+- Licht/donker vóór eerste render uit localStorage huisDag (max 3 uur oud, anders 8-17 uur).
+- perKamer: herkende apparaten in .app i.p.v. .kwh; kamerkaart toont licht en apparaten apart.
+- Q7-kaart: diagnose (aantal delen/andere berichten) in kamersFout; onversleutelde kaartdelen ook proberen.
+- Eufy v4: setInternalLogger + niveau Warn; laatste login-waarschuwingen (geschoond van e-mail/tokens) in de foutmelding bij 'Login failed on both backends'; status fout zonder automatische herhaling.
+
 ## 10.38
 - Eufy: na npm install met al geladen bibliotheek → herstart van het proces (o.herstart) i.p.v. opnieuw requiren; voorkomt 'CategoryProvider with name EufySecurityClientProvider already exists'.
 
