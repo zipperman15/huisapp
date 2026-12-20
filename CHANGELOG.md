@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.40
+- Ramen (raamHtml) alleen met inst.ramen === true; schakelaar bij Weergave en thema's.
+
 ## 10.39
 - Stofzuiger-knop in de kop (54-robot.js): tik = robotBlad, vasthouden 420 ms = kamerkeuze, loslaten op kamer = start.
 - Licht/donker vóór eerste render uit localStorage huisDag (max 3 uur oud, anders 8-17 uur).
