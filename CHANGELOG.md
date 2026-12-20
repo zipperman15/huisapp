@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.31
+- Roborock B01-protocol (Q7-serie): AES-128-CBC met localKey, iv = md5(random+B01_HASH)[9:25], dubbele PKCS7; opdrachten via dps 10000 (service.set_room_clean, service.start_recharge, service.find_device, prop.get/prop.set). Kamerlijst nog niet (zit in de kaart).
+
 ## 10.30
 - GET /api/contractbackups en POST /api/contractterug: contract (en leeg voorschot) terugzetten uit de nachtelijke back-ups. Contractvenster toont het aanbod als het contract leeg is.
 
