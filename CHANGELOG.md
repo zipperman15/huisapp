@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.38
+- Eufy: na npm install met al geladen bibliotheek → herstart van het proces (o.herstart) i.p.v. opnieuw requiren; voorkomt 'CategoryProvider with name EufySecurityClientProvider already exists'.
+
 ## 10.37
 - Uitklapbare Stap voor stap bij SmartThings (stap 1 en 2) en hOn.
 
