@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.51
+- vergelijkBlad: dagoverzicht P1 (kwh, dal, terug, kosten, piek, uren, metingen); energiemeter houdt piek/piekT/n per dag bij, uren voor 8 dagen.
+
 ## 10.50
 - gezondheid per koppeling (ok/waarom/sinds) in de stand en bij Koppelingen; push na een uur stuk (vanaf 7:00).
 - kamerVolumeHtml: volume per speaker in de kamer (− / schuif / +) via /api/media.
