@@ -1,5 +1,11 @@
 # Huis-app — wat is er veranderd
 
+## 10.42
+- deco.js: lokale E4R-login (code=7/16, RSA PKCS1 + AES-CBC, zoals tplinkrouterc6u), client_list en gastnetwerk; telefoons kiezen; Afwezig automatisch (10 min). deco.json mode 600, /api/deco GEVOELIG. Getest tegen een nagebouwde Deco.
+- Plattegrond gebruikt inst.lampHoogte als soort; keuze in plattegrond schrijft lampHoogte terug.
+- Instellingen in rubrieken (Huis / Apparaten en diensten / Jij en je telefoon / Beheer); koppelSamenvatting met alle koppelingen.
+- Robot-icoon bovenaan (bovenaanzicht).
+
 ## 10.41
 - Kop: energie + tandwiel → menuknop (#kopmenu) met popover; minikop data-mk=menu; fix: klik via minikop sloot het menu meteen weer.
 - Robot-icoon (zijaanzicht). Lamphoogte: inst.lampHoogte (+ hoogteGok uit Hue-archetype/naam), eenmalig blad + kaart bij Nog in te vullen.
