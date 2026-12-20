@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.45
+- roborock.js: require('zlib') ontbrak (unit-test in node -e had zlib als REPL-global en miste het). Alle modules gecontroleerd op ontbrekende imports.
+
 ## 10.44
 - weekOverzicht: alleen als geen blad open is en 8 s geen tik; niet onder webdriver (testen faalden zondag na 18 uur).
 
