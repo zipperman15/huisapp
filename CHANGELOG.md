@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.47
+- deco.js: valt terug op de gewone Deco-login (/cgi-bin/luci/;stok=/login?form=keys/auth/login, sysauth-koekje, h=md5(admin+ww)) als de E4R-handdruk niet antwoordt. Getest tegen een nagebouwde Deco van beide soorten.
+
 ## 10.46
 - SmartThings verwijderd (Samsung eist betaald ontwikkelaarsplan voor API_ONLY-apps); smartthings.js/.json worden bij start gewist.
 - binnenBeeld(): kopmenu en robot-kamerkeuze altijd binnen het scherm.
