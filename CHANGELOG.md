@@ -1,5 +1,13 @@
 # Huis-app — wat is er veranderd
 
+## 10.34
+- Q7: kamers via service.get_map_list + service.upload_by_mapid (protocol 300/301, base64 → AES-ECB met sleutel uit sn+model → hex → zlib → protobuf veld 12). dps 121 = werkstand; foutcodes ≥2000 zijn meldingen. kamersFout zichtbaar.
+- Eufy: ruwe reden bij inlogfout.
+
+## 10.33
+- Eufy: 'Socket closed before the connection was established' vertaald; waakhond probeert ook na netwerkfout opnieuw; losse 'connection error' tijdens verbonden niet meer als fout getoond.
+- Wifi-zoeken: tado-brug en Eufy HomeBase als al gekoppeld als die koppelingen bestaan.
+
 ## 10.32
 - B01-herkenning hoofdletterongevoelig; protocol en model in de robotstand en in de melding 'alleen volgen'.
 
