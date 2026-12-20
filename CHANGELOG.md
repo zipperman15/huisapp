@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.53
+- energiemeter: uurGemDag (zelfde dag in 14-dagenritme, anders zelfde weekdag; min. 2 dagen per uur, 18 uren); kop gebruikt die als normaal.
+
 ## 10.52
 - kop: € per uur live (tariefNu: dal/normaal uit contract) met ▲/▼ t.o.v. uurGem; regel vandaag vs normaal tot nu (verwachtTotNu).
 
