@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.52
+- kop: € per uur live (tariefNu: dal/normaal uit contract) met ▲/▼ t.o.v. uurGem; regel vandaag vs normaal tot nu (verwachtTotNu).
+
 ## 10.51
 - vergelijkBlad: dagoverzicht P1 (kwh, dal, terug, kosten, piek, uren, metingen); energiemeter houdt piek/piekT/n per dag bij, uren voor 8 dagen.
 
