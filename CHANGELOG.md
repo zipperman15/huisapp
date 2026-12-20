@@ -1,5 +1,13 @@
 # Huis-app — wat is er veranderd
 
+## 10.50
+- gezondheid per koppeling (ok/waarom/sinds) in de stand en bij Koppelingen; push na een uur stuk (vanaf 7:00).
+- kamerVolumeHtml: volume per speaker in de kamer (− / schuif / +) via /api/media.
+- popups weekoverzicht, jaaroverzicht, lamptypes en na-update vervangen door toastKnop.
+- eufy: diagnose geenApparaten 60 s na verbinden.
+- kluis.js: AES-256-GCM voor deco.json en hon.json, sleutel in .kluissleutel (600); oude bestanden worden omgezet.
+- tests: eenheden.js (importcontrole, Q7-frame/kaart, kluis, nagebouwde Deco E4R en luci).
+
 ## 10.49
 - deco.js luci: Content-Type application/json zoals tplinkrouterc6u; foutcode van de login in de melding.
 
