@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.62
+- leerWizard: lwKlok (aftelring) bij rust/laat/nameten, statusregels met drempel, delta, hits en seconden.
+
 ## 10.61
 - leerWizard: tijdvenster op de klok van de tablet (fix hangen), rust = getrimd gemiddelde 8 s, drempel 0,45×spreiding, 3 hits, gemiddelden over aan-periode en 6 s na uit; handMeting middelt aan/uit tot 50% verschil.
 
