@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.82
+- bladSluitbaar via MutationObserver voor elk .lpblad; leer.bekendVermogen begrensd op meterniveau; kijkHueExtra na 5 s.
+
 ## 10.81
 - sheet(): vaste sluitknop (.lpsluit), dichtvegen, Escape.
 
