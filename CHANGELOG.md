@@ -1,5 +1,9 @@
 # Huis-app — wat is er veranderd
 
+## 10.73
+- lampweg-melding volgt schakelaarLampen; knop ook op lampweg-; meldingen wrap.
+- deurbel: venster wacht op vers beeld (poll 2 s), push wacht tot 15 s op foto nieuwer dan het aanbellen.
+
 ## 10.72
 - meldingen: nogMeerHtml (Apparaten meten, uitgestelde items terughalen).
 
