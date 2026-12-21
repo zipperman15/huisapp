@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.80
+- Ontwerpen knusfilm/liefde/knus; lampRol spots op naam; kerst-rol; Govee kleur (colorRgb) en kelvin uit col; LAMP_MAX_W tegen onzinnige lampmetingen; deelSchoon namen en MAC-sleutels.
+
 ## 10.79
 - 57-delen.js: Deel met Claude (export JSON met plattegrond, lampen, apparaten, momenten, regels, leer-samenvatting, vragen), opgeschoond (deelSchoon).
 
