@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.57
+- leer.beurtStart(naam, duur): niet eerder klaar dan duur-10 min; aftrek van herkende apparaten en bekende lampen/stekkers tijdens de beurt; te lang 'herkend' (>20 min) wordt teruggeteld.
+
 ## 10.56
 - kiosk: schermWaak (wakeLock, bewegingsdetectie 32x24 via camera, deurbel wekt, 2 min → zwart, nacht dim; stand per toestel), kioskExtraItems.
 - /api/siri (allesuit, weg, thuis, moment+naam, robot, stroom) met tekstantwoord; siriHtml met stappen en Probeer.
