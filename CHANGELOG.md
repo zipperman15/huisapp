@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.83
+- deurbelGong (zelfgemaakte WAV via /geluid/gong.wav, apparaten.speelGeluid), gongMag (weekend tot 03:30), KEY_PAUSE voor belOpTv, eufy houdWarm + snellere ffmpeg/HLS-start.
+
 ## 10.82
 - bladSluitbaar via MutationObserver voor elk .lpblad; leer.bekendVermogen begrensd op meterniveau; kijkHueExtra na 5 s.
 
