@@ -1,14 +1,14 @@
 {
 "huisapp": true,
-"versie": "10.55",
+"versie": "10.56",
 "bestanden": {
 "server.js": {
-"sha": "dad8b2988cf0579141ba091ee4ead4f8c3c1251ed26eaf64daf9b83a7e294b90",
-"grootte": 307380
+"sha": "0910667d0efc468343ccb61c4e6d138aa4d865a6705c7ec049697e92b74f51ee",
+"grootte": 309869
 },
 "index.html": {
-"sha": "dbda6b5858d0dfc3a8c6a12eb9ffae06f0b0745eecfe50e3b30b4a6daed9d3f2",
-"grootte": 1146573
+"sha": "27404e2444171110e2c2af342bbf655f7446e12c1757b5c89f7e82967ca8b5f2",
+"grootte": 1157106
 },
 "leer.js": {
 "sha": "ff829e64f5b682d116ed8470541b49b68f9bc41e3062fda7219ceccd4b8a6ef4",
@@ -91,8 +91,8 @@
 "grootte": 1882
 },
 "tv-pagina.js": {
-"sha": "e1887d86b8a91fd707275ee31b1e9b65be4562d63bb5be44ed443593a25d03fb",
-"grootte": 16528
+"sha": "e1db51aff001f2eeb338cf4f8885083be3c3f7eba8889717665c719d8f12a00c",
+"grootte": 20288
 },
 "icoon.png": {
 "sha": "2d62c5ae5ae1fe9394080034804a6a4bc073fe5779a070905b03ddaffaab3550",

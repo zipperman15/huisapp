@@ -1,5 +1,10 @@
 # Huis-app — wat is er veranderd
 
+## 10.56
+- kiosk: schermWaak (wakeLock, bewegingsdetectie 32x24 via camera, deurbel wekt, 2 min → zwart, nacht dim; stand per toestel), kioskExtraItems.
+- /api/siri (allesuit, weg, thuis, moment+naam, robot, stroom) met tekstantwoord; siriHtml met stappen en Probeer.
+- tv: Bose volume, camerarij, schermbeveiliging met /?tablet&tv=1 na 5 min; geen naamvraag in kiosk/tv.
+
 ## 10.55
 - tekening: bezoeker/pakketje bij voordeur (eufy.laatst < 2 min), trommel via hOn, golven bij Bose (muziek of tv), robot rijdt ook bij dweilen/verkennen; huisSleutel uitgebreid.
 
