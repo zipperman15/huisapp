@@ -1,5 +1,13 @@
 # Huis-app — wat is er veranderd
 
+## 10.54
+- apparaten.spreek: Google TTS via Default Media Receiver, alleen als de speaker idle is; volume terug na afloop.
+- hon: begintijd per apparaat, klaar-hook; server machineKlaar (kWh uit minuutbuffer P1 boven basis), perKeer, zegOpSpeaker (8-21, iemand thuis).
+- robot: kWh uit accuverbruik per rit; leer 'uit'/'klaar' → perKeer + logboek.
+- deurbel: deurbelZachter altijd (Spotify + speaker in kamer met tv aan), foto als ntfy-bijlage (fallback tekst).
+- deco: gastWifi (ssid/ww, alleen via /api/gastwifi bij gastmodus), wieVerandert per persoon → logboek; /api/gastmodus.
+- UI: sprekenHtml, deurbel-instellingen, perKeerHtml, restHuisHtml, menu Gasten met wifi-QR; stroomkaart telt licht + apparaten.
+
 ## 10.53
 - energiemeter: uurGemDag (zelfde dag in 14-dagenritme, anders zelfde weekdag; min. 2 dagen per uur, 18 uren); kop gebruikt die als normaal.
 
