@@ -1,5 +1,9 @@
 # Huis-app — wat is er veranderd
 
+## 10.59
+- leerWizard: stappen kies/rust/aan/laat/uit/klaar op /api/p1nu (buffer per seconde), /api/leerhand → leer.handMeting (aan/uit-sprong, piek, stand-by), daarna herrekenAlles.
+- menu: Apparaat meten en Nog te doen (met teller).
+
 ## 10.58
 - leer: beurt bewaart bruto + aftrek (lampen per id/helderheid, herkende apparaten in seconden); herreken()/aftrekWh() met lampWatt-callback.
 - server: minLijn met lamp- en herkend-snapshots, meetTussen met aftrek, perKeer bewaart bruto/aftrek/tarief, herrekenAlles elke 6 uur.
