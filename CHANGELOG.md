@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.87
+- Lampentegel schakelt kamerlampen; pijltje (data-lijst) opent lampenlijst.
+
 ## 10.86
 - Sluipstekkers (rol sluip, sluipRonde, /api/sluip, 58-sluip.js). leerMeldingen respecteren weg/later en ontdubbelen. schakelaarLamp hue:-prefix. isTvBox (KPN TV+): geen gong/volume, pauze bij bel. DOEN_GEDAAN gong/eufylive/deel/sluip. Sferen bovenin via paletknop (kamerSferenHtml). Lampenlijst direct onder tegel. Xbox power-on (LiveID uit certificaat).
 
