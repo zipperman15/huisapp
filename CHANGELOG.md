@@ -1,5 +1,9 @@
 # Huis-app — wat is er veranderd
 
+## 10.58
+- leer: beurt bewaart bruto + aftrek (lampen per id/helderheid, herkende apparaten in seconden); herreken()/aftrekWh() met lampWatt-callback.
+- server: minLijn met lamp- en herkend-snapshots, meetTussen met aftrek, perKeer bewaart bruto/aftrek/tarief, herrekenAlles elke 6 uur.
+
 ## 10.57
 - leer.beurtStart(naam, duur): niet eerder klaar dan duur-10 min; aftrek van herkende apparaten en bekende lampen/stekkers tijdens de beurt; te lang 'herkend' (>20 min) wordt teruggeteld.
 

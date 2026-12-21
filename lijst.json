@@ -1,18 +1,18 @@
 {
 "huisapp": true,
-"versie": "10.57",
+"versie": "10.58",
 "bestanden": {
 "server.js": {
-"sha": "28b184d695390792c002ec688915f19abe75a5f27925b29356cf18fe3feabd45",
-"grootte": 309898
+"sha": "7cb943883e1f1c902cbea6e1edf5794442ef79a70b8a6ca27b6f480f6e08fc9c",
+"grootte": 312703
 },
 "index.html": {
-"sha": "6a68daebff1210f176767ec8affa47789e1c760ff4251fa7ad87a1a5c3006d97",
-"grootte": 1158657
+"sha": "677f7ce6a72f9fef99f969361aab6c9e52c8f917584ab05703f9445e79d7112e",
+"grootte": 1159564
 },
 "leer.js": {
-"sha": "ad124fdffec494fa283955dac0ece7c7ea36abccaabbea0df574e9ecba18f3e7",
-"grootte": 40576
+"sha": "f7537ef57371c2762a5ff3f089dbf4541c5ab1e20ba108b16c9ef6c0a2850fdc",
+"grootte": 43003
 },
 "energieplan.js": {
 "sha": "338c31b92846a6ca63a4991d26cc77e9bd4f4da20f583fd21d51eec08e4cb1d7",
