@@ -1,5 +1,10 @@
 # Huis-app — wat is er veranderd
 
+## 10.64
+- stand(): memo 2 s zolang cache.t gelijk; lampKamer één keer per stand.
+- robot-regexen: dweilt/verkent overal (klaar-bericht, afwezig-beweging, header).
+- menu: Automatisch → Momenten, scrolt naar #autosectie.
+
 ## 10.63
 - allesUit: ook Smart Life-stekkers met rol ledstrip/kerstboom.
 
