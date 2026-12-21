@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.78
+- ONTWERPEN: rol-gebaseerde sferen (lampRol, ontwerpVerdeling). Volumekaart bovenin kamer (grid, geen overloop). leer.twijfel/twijfelAntwoord/twijfelOplossen + melding. ALLE_APPARATEN.
+
 ## 10.77
 - leer.opgegeven: verbruik uit een andere app (kWh/dag), gaat voor op eigen schatting; dutyCycle voor koel-apparaten; /api/opgegeven; invulvenster.
 
