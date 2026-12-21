@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.79
+- 57-delen.js: Deel met Claude (export JSON met plattegrond, lampen, apparaten, momenten, regels, leer-samenvatting, vragen), opgeschoond (deelSchoon).
+
 ## 10.78
 - ONTWERPEN: rol-gebaseerde sferen (lampRol, ontwerpVerdeling). Volumekaart bovenin kamer (grid, geen overloop). leer.twijfel/twijfelAntwoord/twijfelOplossen + melding. ALLE_APPARATEN.
 
