@@ -1,5 +1,10 @@
 # Huis-app — wat is er veranderd
 
+## 10.74
+- UI: routes (Instellingen › …, Kamer › …, Energie › …) automatisch klikbaar (55-ganaar.js): gaPad opent pagina, sectie en uitklappers, flitst het doel; meldingen krijgen Ga naar-knop.
+- eufy: startStationLivestream → ffmpeg (foto: 1 frame jpg; live: HLS fmp4, 30 s), /api/eufy/live, /eufy-live/<token>/, fotoinfo, ffmpeg-installatie via pkg.
+- UI: Foto nu / Live op camerakaarten, live-blad met aftelklok.
+
 ## 10.73
 - lampweg-melding volgt schakelaarLampen; knop ook op lampweg-; meldingen wrap.
 - deurbel: venster wacht op vers beeld (poll 2 s), push wacht tot 15 s op foto nieuwer dan het aanbellen.
