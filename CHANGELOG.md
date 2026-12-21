@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.72
+- meldingen: nogMeerHtml (Apparaten meten, uitgestelde items terughalen).
+
 ## 10.71
 - doenkaarten: Doen-knop (data-doenga2); DOEN_GA siri/spreektest/tabletscherm met siriBlad en tabletBlad (QR).
 
