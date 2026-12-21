@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.67
+- leerWizard: knoppen Hij staat aan / Hij is uit (gemiddelde verschil over tot 20 s) voor sprongen onder de ruis.
+
 ## 10.66
 - leerWizard: koel-flow (rust met motor → trek → erin), cyclus-vlag in handMeting.
 - meetLijst: onbekende sprongen (Vertel → leerVraag), koelkast/vriezer.
