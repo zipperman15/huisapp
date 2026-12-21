@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.68
+- leerWizard: minimale drempel 1,5 W.
+
 ## 10.67
 - leerWizard: knoppen Hij staat aan / Hij is uit (gemiddelde verschil over tot 20 s) voor sprongen onder de ruis.
 
