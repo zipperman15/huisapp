@@ -1,5 +1,9 @@
 # Huis-app — wat is er veranderd
 
+## 10.70
+- eufyHulp: stappenvenster met live status, afvinklijst, regio, opnieuw verbinden, details.
+- apparatenBlad: lerenHtml in eigen blad; energie toont apparatenKaartHtml; menu Apparaten.
+
 ## 10.69
 - eufy: zetLand (regio wisselen + herstart), geenDiag (stations, huizen, regio, laatste logregels), land in stand; UI regio-keuze en details.
 
