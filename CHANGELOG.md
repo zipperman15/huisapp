@@ -1,5 +1,9 @@
 # Huis-app — wat is er veranderd
 
+## 10.66
+- leerWizard: koel-flow (rust met motor → trek → erin), cyclus-vlag in handMeting.
+- meetLijst: onbekende sprongen (Vertel → leerVraag), koelkast/vriezer.
+
 ## 10.65
 - voordeurIds alleen binnen donkerVenster (zonsondergang–avondTot, ochtendVan–zonsopkomst) en met donkerLampen; state buitenSpaar; client tekent gespaarde lampen niet uit.
 
