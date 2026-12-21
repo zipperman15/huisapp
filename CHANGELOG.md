@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.86
+- Sluipstekkers (rol sluip, sluipRonde, /api/sluip, 58-sluip.js). leerMeldingen respecteren weg/later en ontdubbelen. schakelaarLamp hue:-prefix. isTvBox (KPN TV+): geen gong/volume, pauze bij bel. DOEN_GEDAAN gong/eufylive/deel/sluip. Sferen bovenin via paletknop (kamerSferenHtml). Lampenlijst direct onder tegel. Xbox power-on (LiveID uit certificaat).
+
 ## 10.85
 - opruimen1085, koelvraag, koelmaand + opgegevenHist, momentweg-check, film2-migratie, prestaties-API/venster, inst.verborgen voor apparaten, Govee kleur + kalibratie (/api/govee/kal), geluid terug na gong (stop cast, KEY_PLAY), Alle lampen: sferen + lampen apart, backup + extra/logboek.
 
