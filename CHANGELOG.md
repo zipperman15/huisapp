@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.85
+- opruimen1085, koelvraag, koelmaand + opgegevenHist, momentweg-check, film2-migratie, prestaties-API/venster, inst.verborgen voor apparaten, Govee kleur + kalibratie (/api/govee/kal), geluid terug na gong (stop cast, KEY_PLAY), Alle lampen: sferen + lampen apart, backup + extra/logboek.
+
 ## 10.84
 - inst.gong.volumes per speaker, gongTest met speaker/volume, UI-rij per speaker.
 

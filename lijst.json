@@ -1,18 +1,18 @@
 {
 "huisapp": true,
-"versie": "10.84",
+"versie": "10.85",
 "bestanden": {
 "server.js": {
-"sha": "c6489b08b9996e35863f32e0380bbf762284fcb3478b1d10aa5a6efb24ad9684",
-"grootte": 326021
+"sha": "d0f30a94389916b8980adad545a5a84f6c37c4101098185e8ac0f8fd61916022",
+"grootte": 336350
 },
 "index.html": {
-"sha": "62b07beb8dd48dab697c47257a52917d0f39fd74cf90261ce4c8d511de8d306a",
-"grootte": 1288511
+"sha": "55be23fc8c17b8c5f22fa5d133828f9881aa0cbb3889dbaa969de31ded1811fd",
+"grootte": 1309771
 },
 "leer.js": {
-"sha": "cde0635690131c08fbc7cd17e3cb1bc72c53f00c573a2c185e441e5cddfd6ae3",
-"grootte": 49962
+"sha": "cc58eb6325af1b5faf787f7d0a2857b48838fbde5622ce83cff31b717fced800",
+"grootte": 50294
 },
 "energieplan.js": {
 "sha": "338c31b92846a6ca63a4991d26cc77e9bd4f4da20f583fd21d51eec08e4cb1d7",
@@ -31,8 +31,8 @@
 "grootte": 12679
 },
 "govee.js": {
-"sha": "3a446761d194d6d874ee257099e29764e593685fdcec8fb11efd41f7aed5d824",
-"grootte": 5679
+"sha": "0a5da91efeb8a56314b79b6eaac5a9ea54c0006d25281ff169c851400ad5fae7",
+"grootte": 5830
 },
 "automaat.js": {
 "sha": "f2ddf1d1126a2a85b59d7b07547fdd51fc806d90a0e65dcc053ed52e8b71cfb8",
