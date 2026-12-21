@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.69
+- eufy: zetLand (regio wisselen + herstart), geenDiag (stations, huizen, regio, laatste logregels), land in stand; UI regio-keuze en details.
+
 ## 10.68
 - leerWizard: minimale drempel 1,5 W.
 
