@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.65
+- voordeurIds alleen binnen donkerVenster (zonsondergang–avondTot, ochtendVan–zonsopkomst) en met donkerLampen; state buitenSpaar; client tekent gespaarde lampen niet uit.
+
 ## 10.64
 - stand(): memo 2 s zolang cache.t gelijk; lampKamer één keer per stand.
 - robot-regexen: dweilt/verkent overal (klaar-bericht, afwezig-beweging, header).
