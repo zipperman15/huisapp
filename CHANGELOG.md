@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.77
+- leer.opgegeven: verbruik uit een andere app (kWh/dag), gaat voor op eigen schatting; dutyCycle voor koel-apparaten; /api/opgegeven; invulvenster.
+
 ## 10.76
 - Kleurensferen (56-kleursferen.js): 12 paletten + verras me, verdeling op hoek rond het midden van de plattegrond, soort-afhankelijke verzadiging/helderheid, live proef, bewaren als moment.
 
