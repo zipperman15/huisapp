@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.55
+- tekening: bezoeker/pakketje bij voordeur (eufy.laatst < 2 min), trommel via hOn, golven bij Bose (muziek of tv), robot rijdt ook bij dweilen/verkennen; huisSleutel uitgebreid.
+
 ## 10.54
 - apparaten.spreek: Google TTS via Default Media Receiver, alleen als de speaker idle is; volume terug na afloop.
 - hon: begintijd per apparaat, klaar-hook; server machineKlaar (kWh uit minuutbuffer P1 boven basis), perKeer, zegOpSpeaker (8-21, iemand thuis).
