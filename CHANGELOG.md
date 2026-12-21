@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.88
+- Speaker-flag beeld (Chromecast-model) uit volumeblok. leer.koelTel/koelCheck (koeldraait, koellang, koelstil) als melding + push.
+
 ## 10.87
 - Lampentegel schakelt kamerlampen; pijltje (data-lijst) opent lampenlijst.
 
