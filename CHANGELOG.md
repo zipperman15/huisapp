@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.63
+- allesUit: ook Smart Life-stekkers met rol ledstrip/kerstboom.
+
 ## 10.62
 - leerWizard: lwKlok (aftelring) bij rust/laat/nameten, statusregels met drempel, delta, hits en seconden.
 
