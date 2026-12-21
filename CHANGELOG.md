@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.71
+- doenkaarten: Doen-knop (data-doenga2); DOEN_GA siri/spreektest/tabletscherm met siriBlad en tabletBlad (QR).
+
 ## 10.70
 - eufyHulp: stappenvenster met live status, afvinklijst, regio, opnieuw verbinden, details.
 - apparatenBlad: lerenHtml in eigen blad; energie toont apparatenKaartHtml; menu Apparaten.
