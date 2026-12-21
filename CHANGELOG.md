@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.84
+- inst.gong.volumes per speaker, gongTest met speaker/volume, UI-rij per speaker.
+
 ## 10.83
 - deurbelGong (zelfgemaakte WAV via /geluid/gong.wav, apparaten.speelGeluid), gongMag (weekend tot 03:30), KEY_PAUSE voor belOpTv, eufy houdWarm + snellere ffmpeg/HLS-start.
 
