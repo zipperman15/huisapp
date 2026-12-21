@@ -1,5 +1,9 @@
 # Huis-app — wat is er veranderd
 
+## 10.60
+- leerWizard(pre): beurtduur/beurt/beurtklaar-stappen voor programma-apparaten; keuzelijst met vaste apparaten; beurtknop → wizard.
+- Nog te doen: meetLijst (herleren, n<2, zeker<60, niet gemeten) met Meten-knop.
+
 ## 10.59
 - leerWizard: stappen kies/rust/aan/laat/uit/klaar op /api/p1nu (buffer per seconde), /api/leerhand → leer.handMeting (aan/uit-sprong, piek, stand-by), daarna herrekenAlles.
 - menu: Apparaat meten en Nog te doen (met teller).
