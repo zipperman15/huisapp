@@ -1,14 +1,14 @@
 {
 "huisapp": true,
-"versie": "10.97",
+"versie": "10.98",
 "bestanden": {
 "server.js": {
-"sha": "cc51f25791e7bcf2700915638e6a4c16b8cfb02b4240f9a5882853b128b8e103",
-"grootte": 369660
+"sha": "05c63f0c68a4faa31aabe9f10ffc11438dd3d59fd2bfcad5bd494b88eacb1809",
+"grootte": 370489
 },
 "index.html": {
-"sha": "8ff3522de8b088394f617e07f678559c30570006795eb13062ead4b736cbb9fb",
-"grootte": 1353928
+"sha": "7c2024287e0a3bc2fdcdf98900447572f35a4c310ff97aa372045e7e6a5f17d2",
+"grootte": 1354354
 },
 "leer.js": {
 "sha": "76c5a622aef41d26fb88212c529e7ced8963926b1a80840e63cf61eab00b123c",
@@ -67,8 +67,8 @@
 "grootte": 6740
 },
 "samsung.js": {
-"sha": "85f3b7c31bf80fac3b04ab9a9ee04f2039955afaadaf4dda3fd7c7bfaedecd7a",
-"grootte": 6185
+"sha": "c70af8c8b924247c92930258188a59b11fdf1f822068086c28b0f109cb4c5e2a",
+"grootte": 9092
 },
 "netzoek.js": {
 "sha": "0150e492d57c7730e354f4269395bf02ac6d70c9924cf2c802ace00ac6e3a2ce",
