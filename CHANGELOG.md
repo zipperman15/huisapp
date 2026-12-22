@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.90
+- Bel: auto-live bij aanbellen + jpg uit dezelfde stroom; Eufy picture-property genegeerd na eigen foto; popup toont live/foto; eufyBelCheck direct na SSE.
+
 ## 10.89
 - Sluipstekker-controle (/api/sluip controle, GET /api/sluip/controle), bewaking schakelen/offline, gemeten stand-by.
 
