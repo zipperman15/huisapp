@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.93
+- raamDicht (auto Tado uit bij snelle temp-daling, terug bij stijging/45 min). weekOverzicht + /api/week + zondag-push + weekBlad. Bel-live 15 s, foto bij batterij < 25%.
+
 ## 10.92
 - sluipLos: losTot 3 uur (ook 's nachts); /api/apparaat tv/xbox/speaker aan zet eerst sluipstekker aan; client toont melding/fout uit antwoord.
 
