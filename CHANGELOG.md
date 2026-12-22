@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.94
+- badSchema: Smart Life-thermostaat (badkamer) op tijdblok, flankgestuurd; /api/badschema; kaart + blad in Energie. Live: oude HLS-stukjes weg bij start, liveBestand pas na ffmpeg-start.
+
 ## 10.93
 - raamDicht (auto Tado uit bij snelle temp-daling, terug bij stijging/45 min). weekOverzicht + /api/week + zondag-push + weekBlad. Bel-live 15 s, foto bij batterij < 25%.
 

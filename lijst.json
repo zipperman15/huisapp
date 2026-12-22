@@ -1,14 +1,14 @@
 {
 "huisapp": true,
-"versie": "10.93",
+"versie": "10.94",
 "bestanden": {
 "server.js": {
-"sha": "3b44b382d36686e88056ca4683e9d5f839a3086181301afe7013c0610525e542",
-"grootte": 363788
+"sha": "7782e999548c874aed092eaf99f2a05252c9a440b2136ca038419f3ac11a9c81",
+"grootte": 366715
 },
 "index.html": {
-"sha": "2104077dd0e5f5156bb0dd65affe25ad2eb5f32e43afc2fd9c3d5e820d1eecd8",
-"grootte": 1340550
+"sha": "ebca84a9cdda21226d786be41ee99315cad2dc9a7c64d936bed529a792d6b30f",
+"grootte": 1345632
 },
 "leer.js": {
 "sha": "76c5a622aef41d26fb88212c529e7ced8963926b1a80840e63cf61eab00b123c",
@@ -59,8 +59,8 @@
 "grootte": 3701
 },
 "eufy.js": {
-"sha": "43483674f3841042da5e4305b338682c2460301d237990ff118dcc198de0fb1e",
-"grootte": 27153
+"sha": "c699879a5ace8d217690c7c338c680d3f9ea36f034dd02b48fd171f450168585",
+"grootte": 27498
 },
 "spotifycast.js": {
 "sha": "3571ad22dcbe2d7d3bb61cf6268358a75a5debf7fd64384ae3b0ad357fb591ff",
