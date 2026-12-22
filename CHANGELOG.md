@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.95
+- badSchema standaard 06:30-08:00.
+
 ## 10.94
 - badSchema: Smart Life-thermostaat (badkamer) op tijdblok, flankgestuurd; /api/badschema; kaart + blad in Energie. Live: oude HLS-stukjes weg bij start, liveBestand pas na ffmpeg-start.
 
