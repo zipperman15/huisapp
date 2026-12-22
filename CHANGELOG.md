@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.89
+- Sluipstekker-controle (/api/sluip controle, GET /api/sluip/controle), bewaking schakelen/offline, gemeten stand-by.
+
 ## 10.88
 - Speaker-flag beeld (Chromecast-model) uit volumeblok. leer.koelTel/koelCheck (koeldraait, koellang, koelstil) als melding + push.
 
