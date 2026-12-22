@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.91
+- gongTerugzetten: tv en lampen die via HDMI-CEC meegaan met de gong weer uit (75 s, niet hal/voordeur, stopt bij eigen actie).
+
 ## 10.90
 - Bel: auto-live bij aanbellen + jpg uit dezelfde stroom; Eufy picture-property genegeerd na eigen foto; popup toont live/foto; eufyBelCheck direct na SSE.
 
