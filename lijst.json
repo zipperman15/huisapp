@@ -1,14 +1,14 @@
 {
 "huisapp": true,
-"versie": "10.95",
+"versie": "10.96",
 "bestanden": {
 "server.js": {
-"sha": "16a368d7464fb69ad262b2436bc89fb7ad20b8445045e1bf0564d0a5c1604006",
-"grootte": 366715
+"sha": "b1be3a7923c76ea2612e284dea455a25f391ef5d7c617226cc3bab81d9ac19fc",
+"grootte": 367610
 },
 "index.html": {
-"sha": "78d5a6c3624e3131a5b836f5aa6a42edd6451647f1298d5ccea16f15433349ca",
-"grootte": 1345808
+"sha": "53f9097cba1bf057cd11e991465f0cbc998634b60e127915cc543ffb839c9fb9",
+"grootte": 1346254
 },
 "leer.js": {
 "sha": "76c5a622aef41d26fb88212c529e7ced8963926b1a80840e63cf61eab00b123c",
@@ -19,8 +19,8 @@
 "grootte": 18475
 },
 "apparaten.js": {
-"sha": "9dacbe11036dad5b90b9bb23e2ce30cff8d2b996c10f34121a3fbb0ac10d2eb9",
-"grootte": 26631
+"sha": "5a3c50bb183a2e83da08a01d5ee6cb947be53381546d9a4786b68a00a832b529",
+"grootte": 26798
 },
 "tado.js": {
 "sha": "b013ab98fedd848915567838e1d493fa3da61f4e750ba789837725c9c5daf827",

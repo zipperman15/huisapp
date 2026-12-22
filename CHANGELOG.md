@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.96
+- Gong: speakers in kamer met Samsung-tv aan overslaan, tv-belpagina speelt gong (&gong=1). castSpreek STOP met sessionId.
+
 ## 10.95
 - badSchema standaard 06:30-08:00.
 
