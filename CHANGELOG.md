@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.92
+- sluipLos: losTot 3 uur (ook 's nachts); /api/apparaat tv/xbox/speaker aan zet eerst sluipstekker aan; client toont melding/fout uit antwoord.
+
 ## 10.91
 - gongTerugzetten: tv en lampen die via HDMI-CEC meegaan met de gong weer uit (75 s, niet hal/voordeur, stopt bij eigen actie).
 
