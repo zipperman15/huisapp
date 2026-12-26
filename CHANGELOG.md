@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.115
+- Voorstel wifi-rustig toegepast: netwerkscan bij start/12 u/speaker kwijt/op verzoek, 8 tegelijk; speakers+tv 30 s zonder open app (wek bij SSE); tv uit na 2 missers; Deco 3 min (1 min met autoWeg, 10 min na 3 fouten); P1-zoeken met terugval tot 60 min.
+
 ## 10.114
 - nooitUit(): vriezer/koelkast (naam of plek) nooit sluip, geen sluiptip; rapport toont gemiddeld W, kWh/jaar, oordeel >300 kWh. Stekkernieuw: Ja, sluipstekker / Alleen meten.
 
