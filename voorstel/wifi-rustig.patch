@@ -1,0 +1,236 @@
+diff -u a/apparaten.js b/apparaten.js
+--- a/apparaten.js	2026-12-26 22:41:50.887346816 +0100
++++ b/apparaten.js	2026-12-26 22:41:50.888906298 +0100
+@@ -473,12 +473,14 @@
+   }
+ }
+ 
+-// zoek elke 10 minuten opnieuw (ip-adressen kunnen veranderen)
++// het hele netwerk aflopen: bij het opstarten, 2x per dag, als er een speaker kwijt is of op verzoek (zie zoekRonde);
++// in kleine groepjes, zodat de wifi er niets van merkt
++const GROEP = 8;
+ async function zoek(lijst) {
+   const ips = lijst || Array.from({ length: 254 }, (_, i) => BASIS + (i + 1));
+-  for (let i = 0; i < ips.length; i += 32) {
++  for (let i = 0; i < ips.length; i += GROEP) {
+     await Promise.all(
+-      ips.slice(i, i + 32).map(async (ip) => {
++      ips.slice(i, i + GROEP).map(async (ip) => {
+         const [c, t] = await Promise.all([poortOpen(ip, CAST_POORT), poortOpen(ip, 8001)]);
+         if (c && !cast[ip]) cast[ip] = Object.assign({ gezien: 0 }, await castNaam(ip));
+         if (t && !tvs[ip]) {
+@@ -508,12 +510,16 @@
+   );
+   await Promise.all(
+     Object.keys(tvs).map(async (ip) => {
+-      const r = await tvStand(ip);
++      // één gemist antwoord is nog geen uitgezette tv: eerst nog een keer vragen
++      const r = (await tvStand(ip)) || (tvs[ip].aan ? await tvStand(ip) : null);
+       if (r) Object.assign(tvs[ip], r, { gezien: Date.now() });
+       else tvs[ip].aan = false; // tv helemaal uit: geen antwoord
+     })
+   );
+-  for (const ip of Object.keys(cast)) if (Date.now() - cast[ip].gezien > 30 * 60e3 && cast[ip].gezien) delete cast[ip];
++  for (const ip of Object.keys(cast)) if (Date.now() - cast[ip].gezien > 30 * 60e3 && cast[ip].gezien) {
++      delete cast[ip];
++      kwijt = 3;
++    }
+   await Promise.all(
+     Object.values(groepen).map(async (g) => {
+       const r = await vraagCast(g.ip, g.poort);
+@@ -531,7 +537,38 @@
+   );
+ }
+ 
+-let gestart = false;
++let gestart = false,
++  kwijt = 0, // zoveel keer nog zoeken naar een verdwenen speaker
++  laatstGezocht = 0,
++  zoekt = null,
++  wekker = null; // maakt de wachttijd tussen twee rondes korter
++const RUST = 30e3; // niemand heeft de app open: rustiger verversen
++// is het tijd om het hele netwerk af te lopen?
++function moetZoeken(nu, o) {
++  const sinds = nu - o.laatst;
++  if (o.leeg) return sinds >= 10 * 60e3 * Math.min(6, Math.max(1, o.pogingen));
++  if (o.kwijt) return sinds >= 30 * 60e3;
++  return sinds >= 12 * 3600e3;
++}
++let pogingen = 0,
++  zoekIps;
++function zoekNu() {
++  if (zoekt) return zoekt;
++  laatstGezocht = Date.now();
++  pogingen++;
++  if (kwijt) kwijt--;
++  zoekt = zoek(zoekIps)
++    .catch(() => {})
++    .then(() => {
++      zoekt = null;
++      if (Object.keys(cast).length || Object.keys(tvs).length) pogingen = 0;
++    });
++  return zoekt;
++}
++// de app gaat open: meteen verse standen
++function wek() {
++  if (wekker) wekker();
++}
+ function start(opties = {}) {
+   if (gestart) return;
+   gestart = true;
+@@ -539,14 +576,26 @@
+     try {
+       await ververs();
+     } catch (e) {}
+-    setTimeout(loop, opties.elke || 10000);
++    const rustig = opties.actief && !opties.actief();
++    let t;
++    const door = () => {
++      clearTimeout(t);
++      wekker = null;
++      loop();
++    };
++    t = setTimeout(door, opties.elke || (rustig ? RUST : 10000));
++    wekker = rustig ? door : null;
+   };
++  zoekIps = opties.ips;
+   zoekMdns()
+     .catch(() => {})
+-    .then(() => zoek(opties.ips))
++    .then(zoekNu)
+     .then(loop);
+   setInterval(() => zoekMdns().catch(() => {}), 10 * 60e3);
+-  setInterval(() => zoek(opties.ips).catch(() => {}), 10 * 60e3);
++  setInterval(() => {
++    const leeg = !Object.keys(cast).length && !Object.keys(tvs).length;
++    if (moetZoeken(Date.now(), { laatst: laatstGezocht, leeg, kwijt, pogingen })) zoekNu();
++  }, 60e3);
+ }
+ 
+ // kamer bij naam: "Bose woonkamer" -> woonkamer. Met handmatige keuze via assign.
+@@ -750,6 +799,9 @@
+   speelGeluid,
+   _dnsLees: dnsLees,
+   start,
++  wek,
++  zoekNu,
++  _moetZoeken: moetZoeken,
+   stand,
+   kamerVan,
+   _vraagCast: vraagCast,
+diff -u a/deco.js b/deco.js
+--- a/deco.js	2026-12-26 22:41:50.890555658 +0100
++++ b/deco.js	2026-12-26 22:41:50.892217372 +0100
+@@ -224,12 +224,20 @@
+       gastWifi = gg ? { ssid: String(gg.ssid).slice(0, 64), ww: String(gg.password || gg.psk_key || gg.key || '').slice(0, 64), open: !(gg.password || gg.psk_key || gg.key) } : null;
+     } catch (e) {}
+     fout = null;
++    missers = 0;
+     bijgewerkt = nu;
+     thuisCheck();
+   } catch (e) {
++    missers++;
+     fout = String(e.message || e).slice(0, 160);
+   }
+ }
++// hoe lang wachten: met automatisch Afwezig elke minuut, anders elke 3 minuten; lukt het niet, dan steeds rustiger
++let missers = 0;
++function wachttijd() {
++  if (missers >= 3) return 10 * 60e3;
++  return opslag.autoWeg ? 60e3 : 3 * 60e3;
++}
+ // wie is er thuis: een telefoon die de laatste 10 minuten op de wifi was (iPhones gaan soms even van de wifi af)
+ function thuis() {
+   const nu = Date.now(),
+@@ -302,8 +310,11 @@
+   } catch (e) {
+     opslag = {};
+   }
+-  if (opslag.wachtwoord) setTimeout(() => ververs().catch(() => {}), 12000);
+-  setInterval(() => opslag.wachtwoord && ververs().catch(() => {}), 60e3);
++  const ronde = async () => {
++    if (opslag.wachtwoord) await ververs().catch(() => {});
++    setTimeout(ronde, opslag.wachtwoord ? wachttijd() : 60e3);
++  };
++  setTimeout(ronde, 12000);
+ }
+ function stand() {
+   const tel = opslag.telefoons || {};
+diff -u a/energiemeter.js b/energiemeter.js
+--- a/energiemeter.js	2026-12-26 22:41:50.893815735 +0100
++++ b/energiemeter.js	2026-12-26 22:41:50.895419688 +0100
+@@ -50,9 +50,9 @@
+ 
+ async function zoek() {
+   const ips = Array.from({ length: 254 }, (_, i) => BASIS + (i + 1));
+-  for (let i = 0; i < ips.length; i += 32) {
++  for (let i = 0; i < ips.length; i += 8) {
+     const res = await Promise.all(
+-      ips.slice(i, i + 32).map(async (ip) => {
++      ips.slice(i, i + 8).map(async (ip) => {
+         const j = await haal('http://' + ip + '/api', 800);
+         if (j && /WTR/i.test(j.product_type || '') && !opslag.waterIp) {
+           opslag.waterIp = ip;
+@@ -70,10 +70,14 @@
+   }
+   return null;
+ }
++// steeds minder vaak zoeken als de meter niet te vinden is: na 5, 10, 20, 40 en daarna elke 60 minuten
++let zoekPogingen = 0;
++const zoekWacht = () => Math.min(60, 5 * 2 ** Math.max(0, zoekPogingen - 1)) * 60e3;
+ async function lees() {
+   if (!opslag.ip) {
+-    if (Date.now() - laatst > 5 * 60e3 || !laatst) {
++    if (Date.now() - laatst > zoekWacht() || !laatst) {
+       laatst = Date.now();
++      zoekPogingen++;
+       await zoek();
+     }
+     if (!opslag.ip) {
+@@ -87,8 +91,9 @@
+     // het bekende adres niet vergeten (na een herstart is er nog geen meting, en één gemiste keer is geen reden);
+     // reageert hij langer dan 5 minuten niet, dan elke 5 minuten zoeken of hij een ander adres heeft gekregen
+     if (!lees.sinds) lees.sinds = Date.now();
+-    if (Date.now() - Math.max(nu ? nu.t : 0, lees.sinds) > 5 * 60e3 && Date.now() - laatst > 5 * 60e3) {
++    if (Date.now() - Math.max(nu ? nu.t : 0, lees.sinds) > 5 * 60e3 && Date.now() - laatst > zoekWacht()) {
+       laatst = Date.now();
++      zoekPogingen++;
+       const oud = opslag.ip;
+       opslag.ip = null;
+       const ip = await zoek().catch(() => null);
+@@ -96,6 +101,7 @@
+     }
+     return;
+   }
++  zoekPogingen = 0;
+   const kwh =
+     d.total_power_import_kwh != null ? d.total_power_import_kwh : (d.total_power_import_t1_kwh || 0) + (d.total_power_import_t2_kwh || 0);
+   const terug =
+diff -u a/server.js b/server.js
+--- a/server.js	2026-12-26 22:41:50.896883582 +0100
++++ b/server.js	2026-12-26 22:41:50.898510960 +0100
+@@ -7399,6 +7399,7 @@
+         });
+         res.write('retry: 3000\n\n');
+         luisteraars.add(res);
++        apparaten.wek();
+         req.on('close', () => luisteraars.delete(res));
+         {
+           const q = new URL(req.url, 'http://x').searchParams;
+@@ -8442,6 +8443,7 @@
+       // wat zit er nog meer op de wifi? (alleen kijken)
+       if (req.method === 'POST' && url === '/api/netzoek') {
+         if (!netZoekCache || Date.now() - netZoekCache.t > 60e3) {
++          apparaten.zoekNu();
+           const lijst = await require('./netzoek').zoek();
+           const bekend = new Set();
+           try {
+@@ -9212,7 +9214,7 @@
+     setTimeout(autoUpdate, 60e3);
+     setInterval(autoUpdate, 6 * 3600e3);
+     meet();
+-    apparaten.start();
++    apparaten.start({ actief: () => luisteraars.size > 0 });
+     tado.start();
+     smartlife.start();
+     govee.start();
