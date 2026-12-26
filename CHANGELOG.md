@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.114
+- nooitUit(): vriezer/koelkast (naam of plek) nooit sluip, geen sluiptip; rapport toont gemiddeld W, kWh/jaar, oordeel >300 kWh. Stekkernieuw: Ja, sluipstekker / Alleen meten.
+
 ## 10.113
 - Ochtendcheck (/api/ochtend, 65-ochtend.js): push om 8:00, stappenblad vannacht/stekkers/tips/RTL, opent 1x per toestel per dag. Nachtvenster sluiprapport 1-7 uur. Vaste verbruikers: vriezer buiten, koffiehoek, oven/kookplaat (schatting).
 
