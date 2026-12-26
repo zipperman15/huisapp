@@ -1,14 +1,14 @@
 {
 "huisapp": true,
-"versie": "10.115",
+"versie": "10.116",
 "bestanden": {
 "server.js": {
-"sha": "14660b747486259240954a5aa3f8807d96025b16199b3c06f22a4c9e178d61ad",
-"grootte": 417229
+"sha": "ee4c7e5463586b608f82786291c10c9b3f57e82a498ba21590141534b94947b3",
+"grootte": 418560
 },
 "index.html": {
-"sha": "aebed9fbe3ac34e12b05776b8af6cc249b54412dc974887781ed88f6c0d1b338",
-"grootte": 1404950
+"sha": "c12b28e57d1ad08afdb13689e812df5035e9b0c7ffc0a5ffa1ddb4c51018414f",
+"grootte": 1406477
 },
 "leer.js": {
 "sha": "f9ea3399a073076171acada0f42aa5ed107ce665889d2c6d012ca4f3b4530b66",
@@ -23,16 +23,16 @@
 "grootte": 28473
 },
 "tado.js": {
-"sha": "b013ab98fedd848915567838e1d493fa3da61f4e750ba789837725c9c5daf827",
-"grootte": 9891
+"sha": "bd934b97fd58de96a0d6653394109d789746b15559d4f385c6bc306cf515d875",
+"grootte": 10003
 },
 "smartlife.js": {
-"sha": "e5b88080d6dd408a9052a6ef2a0f2e79455fd3804e82e743f9cb514f9ab2528a",
-"grootte": 12679
+"sha": "9cd0bd1d120f405f98408ac7c7e4353502661d19f7f703696baad2e8cc5e138e",
+"grootte": 12715
 },
 "govee.js": {
-"sha": "0a5da91efeb8a56314b79b6eaac5a9ea54c0006d25281ff169c851400ad5fae7",
-"grootte": 5830
+"sha": "8361c56a12ffd05e5c5aba78a432e51003f6c18722d4cdb2c77d228400c62d75",
+"grootte": 5975
 },
 "automaat.js": {
 "sha": "f2ddf1d1126a2a85b59d7b07547fdd51fc806d90a0e65dcc053ed52e8b71cfb8",
@@ -47,8 +47,8 @@
 "grootte": 14916
 },
 "spotify.js": {
-"sha": "951f87ee84a26a6af2adec964445db53f835e9492dc54097166c9038d8b2cb6d",
-"grootte": 18553
+"sha": "349d77998f90df3388dcbb695e51c54998974d6a7e6ef4177cb10d7a0d9a8f12",
+"grootte": 18873
 },
 "vakantie.js": {
 "sha": "3f697bb3fc6256c60c34823bcf8e35e2e585bde34cb08bd387424ed30b3a6dd0",

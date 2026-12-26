@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.116
+- hue() timeout 6 s, laad() één vraag tegelijk, stand() deelt lopende berekening. haalWeer timeout 8 s + 2 min pauze na fout (hamerde bij elke stand()). Timeouts Smart Life/Tado/Govee 15 s, Govee niet overlappen. Spotify 30 s als niets speelt en app dicht. SSE: keepalive, volgelopen verbinding weg; app sluit live na 30 s achtergrond (wandtablet niet), 3 s-terugval alleen in beeld.
+
 ## 10.115
 - Voorstel wifi-rustig toegepast: netwerkscan bij start/12 u/speaker kwijt/op verzoek, 8 tegelijk; speakers+tv 30 s zonder open app (wek bij SSE); tv uit na 2 missers; Deco 3 min (1 min met autoWeg, 10 min na 3 fouten); P1-zoeken met terugval tot 60 min.
 
