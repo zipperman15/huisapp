@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.122
+- leer.js MAX_DUUR per apparaatsoort: te lang -> onbekend, oude duren opgeschoond. vasteVerbruikers: alleen bereikbare lampen, speakers alleen weg bij tv-sluipstekker, modem 8 W.
+
 ## 10.121
 - smartlife wattVan(): cur_power, anders/bij 0 gemiddelde uit add_ele per 10 min. Prestaties: stekkers met codes.
 
