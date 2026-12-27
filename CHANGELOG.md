@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.126
+- INSTELLEN sluiptest: sluipstekker offline of niet gecontroleerd -> sluipControleBlad.
+
 ## 10.125
 - Licht bij donker: offline tuya overslaan, mislukte lampen bij naam.
 
