@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.125
+- Licht bij donker: offline tuya overslaan, mislukte lampen bij naam.
+
 ## 10.124
 - isLamp(): lampen niet als nachtverdachte en niet in logboekCheck raar-aan.
 
