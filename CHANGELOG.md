@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.127
+- apparaten: routinescan alleen bekende ips (speakernamen.json + _tv), volledige scan alleen leeg/verzoek/kwijt max 1x per 6 u.
+
 ## 10.126
 - INSTELLEN sluiptest: sluipstekker offline of niet gecontroleerd -> sluipControleBlad.
 
