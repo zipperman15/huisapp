@@ -1,6 +1,9 @@
 # Huis-app — wat is er veranderd
 
 ## 10.120
+- sluipLog slaat stekkers zonder cur_power over (was 0 W); rapportadvies geen meting.
+
+## 10.120
 - Vriezer-advies: winterkanttekening (nov-mrt) bij jaarbedrag.
 
 ## 10.119

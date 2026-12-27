@@ -3,12 +3,12 @@
 "versie": "10.120",
 "bestanden": {
 "server.js": {
-"sha": "2bd91ac5c54516f286fa6abccd1e99dcd76577957f3f709f9d22999b857d324b",
-"grootte": 420325
+"sha": "558f5b881cbc4b1c5ae2bc46a285c05db32b28b837762dc4630769a5d3a98fd1",
+"grootte": 420922
 },
 "index.html": {
-"sha": "08c8f76bb042e182560bbf8739497d15735779692270e848b6192515e3959116",
-"grootte": 1410814
+"sha": "226f5ea9f6e64079c681e676ba5265cedc3409d2676afb742bec795bafaea086",
+"grootte": 1411048
 },
 "leer.js": {
 "sha": "f9ea3399a073076171acada0f42aa5ed107ce665889d2c6d012ca4f3b4530b66",
