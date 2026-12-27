@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.118
+- Deel met Claude: tekst vooraf klaarzetten, kopieerTekst() synchroon (execCommand, werkt op iOS/http), terugval met knop Kopieer alles.
+
 ## 10.117
 - naVerplaatsen(): stekkermetingen tellen pas vanaf rondgang.sinds (rapport + ochtendcheck). Plek Koffiehoek. Schatting koffiehoek vervalt bij coffee/corner of gekozen plek.
 
