@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.123
+- nachtBlokken(): onbekende blokken 23-8 u met verdachten (badkamer, wijzigingen, stekkers), antwoorden via /api/ochtend {blok,wat} -> leer.label. /api/basisnu + basisNuBlad. leer.onbekendLijst.
+
 ## 10.122
 - leer.js MAX_DUUR per apparaatsoort: te lang -> onbekend, oude duren opgeschoond. vasteVerbruikers: alleen bereikbare lampen, speakers alleen weg bij tv-sluipstekker, modem 8 W.
 
