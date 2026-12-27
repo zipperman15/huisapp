@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.124
+- isLamp(): lampen niet als nachtverdachte en niet in logboekCheck raar-aan.
+
 ## 10.123
 - nachtBlokken(): onbekende blokken 23-8 u met verdachten (badkamer, wijzigingen, stekkers), antwoorden via /api/ochtend {blok,wat} -> leer.label. /api/basisnu + basisNuBlad. leer.onbekendLijst.
 
