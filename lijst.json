@@ -1,14 +1,14 @@
 {
 "huisapp": true,
-"versie": "10.120",
+"versie": "10.121",
 "bestanden": {
 "server.js": {
-"sha": "558f5b881cbc4b1c5ae2bc46a285c05db32b28b837762dc4630769a5d3a98fd1",
-"grootte": 420922
+"sha": "357faa5dc228b9a019d97ea1aca2fa159c7a2fd763ec2fef204e9eaee62679b8",
+"grootte": 421211
 },
 "index.html": {
-"sha": "226f5ea9f6e64079c681e676ba5265cedc3409d2676afb742bec795bafaea086",
-"grootte": 1411048
+"sha": "8266807c1111f6616365e91b5cbd272fc0255a095794a91ccf3ace856c158fb2",
+"grootte": 1411365
 },
 "leer.js": {
 "sha": "f9ea3399a073076171acada0f42aa5ed107ce665889d2c6d012ca4f3b4530b66",
@@ -27,8 +27,8 @@
 "grootte": 10003
 },
 "smartlife.js": {
-"sha": "9cd0bd1d120f405f98408ac7c7e4353502661d19f7f703696baad2e8cc5e138e",
-"grootte": 12715
+"sha": "123b0ad53713874f95f3e72e57cf801b50f4f7ac9f8bb1f90856891f7a014200",
+"grootte": 13977
 },
 "govee.js": {
 "sha": "8361c56a12ffd05e5c5aba78a432e51003f6c18722d4cdb2c77d228400c62d75",

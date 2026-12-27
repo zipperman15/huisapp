@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.121
+- smartlife wattVan(): cur_power, anders/bij 0 gemiddelde uit add_ele per 10 min. Prestaties: stekkers met codes.
+
 ## 10.120
 - sluipLog slaat stekkers zonder cur_power over (was 0 W); rapportadvies geen meting.
 
