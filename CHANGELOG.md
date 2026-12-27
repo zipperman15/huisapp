@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.119
+- apparaten.js: speakernamen.json onthoudt laatst bekende castnaam per ip; onbekende naam opnieuw vragen (voorkwam dat Speaker N in woon viel en de gong overal oversloeg). sluipLog: badkamer elektrisch verwarmt per uur; ochtendtip bij >=10% nacht.
+
 ## 10.118
 - Deel met Claude: tekst vooraf klaarzetten, kopieerTekst() synchroon (execCommand, werkt op iOS/http), terugval met knop Kopieer alles.
 
