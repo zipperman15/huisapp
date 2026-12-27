@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.117
+- naVerplaatsen(): stekkermetingen tellen pas vanaf rondgang.sinds (rapport + ochtendcheck). Plek Koffiehoek. Schatting koffiehoek vervalt bij coffee/corner of gekozen plek.
+
 ## 10.116
 - hue() timeout 6 s, laad() één vraag tegelijk, stand() deelt lopende berekening. haalWeer timeout 8 s + 2 min pauze na fout (hamerde bij elke stand()). Timeouts Smart Life/Tado/Govee 15 s, Govee niet overlappen. Spotify 30 s als niets speelt en app dicht. SSE: keepalive, volgelopen verbinding weg; app sluit live na 30 s achtergrond (wandtablet niet), 3 s-terugval alleen in beeld.
 
