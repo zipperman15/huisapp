@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.120
+- Vriezer-advies: winterkanttekening (nov-mrt) bij jaarbedrag.
+
 ## 10.119
 - apparaten.js: speakernamen.json onthoudt laatst bekende castnaam per ip; onbekende naam opnieuw vragen (voorkwam dat Speaker N in woon viel en de gong overal oversloeg). sluipLog: badkamer elektrisch verwarmt per uur; ochtendtip bij >=10% nacht.
 
