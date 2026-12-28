@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.137
+- Tado batteryState uit dagelijkse /zones in batterijLijst (grof: goed/bijna leeg; AA/AAA).
+
 ## 10.136
 - isWeg()/wegGezien: overgeslagen weggehaalde meldingen niet meer van inst.weg gesnoeid. lampweg-meldingen alleen nog met inst.lampWegMelden.
 
