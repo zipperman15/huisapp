@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.129
+- Takenlijst: vriezer schoonmaken (doen vriezerschoon).
+
 ## 10.128
 - leer.js: dagVan/uurVan met vaste Intl-formatter + memo per minuut (profiel: 0,62 -> 0,024 ms per meting). apparaten: bekendeIps alleen opgeslagen ips; volledige scan bij start als laatste >6 u (_volledig onthouden).
 
