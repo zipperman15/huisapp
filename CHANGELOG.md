@@ -1,5 +1,10 @@
 # Huis-app — wat is er veranderd
 
+## 10.138
+- rolVeilig: stekker met koel/vriez-naam verliest rol (kerstboom/ledstrip/sluip) en krijgt plek; kerstboomstap slaat offline en nooitUit over.
+- foutlog.js (lege catches → meldFout, ook van de telefoon via /api/foutlog; e-mail/MAC/IP/sleutels weggepoetst), planner.js (setInterval centraal, geen overlap, hangen gemeld), reken.js + rekentests als publicatiepoort.
+- Gong-cast: sessie i.p.v. ongedefinieerde app. Grotere tikvlakken (padlink, ocstip).
+
 ## 10.137
 - Tado batteryState uit dagelijkse /zones in batterijLijst (grof: goed/bijna leeg; AA/AAA).
 

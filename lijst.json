@@ -1,38 +1,38 @@
 {
 "huisapp": true,
-"versie": "10.137",
+"versie": "10.138",
 "bestanden": {
 "server.js": {
-"sha": "34bed00cb2688f1bdde6b0a8246467d353d132ab4c7a9a7b9f79745badbffe8e",
-"grootte": 434100
+"sha": "56ce63447882d85ba7d6cafb7f9deb98f06ec74ca93d15b6ce415dee605c0e45",
+"grootte": 431602
 },
 "index.html": {
-"sha": "7c4143d3054d13ca4234f20c26f26d1eaedae98e9975708df4a2f528b62733cf",
-"grootte": 1429078
+"sha": "ad403ddb533703dcf6a53e58ed97c03a6e2e4b5b63b827879425c6a892743c40",
+"grootte": 1432400
 },
 "leer.js": {
-"sha": "ea82453405881fa9d49027928bd0074fde3e6f4e845b816d7233ddc2481e40e1",
-"grootte": 57100
+"sha": "2cfab1324e6c7c9f8926d7ba47e4a00a7314b42322c7e4099bc792233fd4d03d",
+"grootte": 56698
 },
 "energieplan.js": {
 "sha": "338c31b92846a6ca63a4991d26cc77e9bd4f4da20f583fd21d51eec08e4cb1d7",
 "grootte": 18475
 },
 "apparaten.js": {
-"sha": "9275f107dfddaee638fd23736b2cda01f6fcd42fcef884569ec7fb10e706c006",
-"grootte": 31175
+"sha": "e10c7db93288730ae4cfd76388345f70918f343aa970a482241880e2bba8b0f1",
+"grootte": 31565
 },
 "tado.js": {
-"sha": "4c1c79cbe85ec3cc2100b994e9019c5a5371fb30273938c59aa58b11189a1cda",
-"grootte": 10697
+"sha": "e713d0059ca66183712046679aec8c58a37e05d0ad2ab780753615507f901a2e",
+"grootte": 10807
 },
 "smartlife.js": {
-"sha": "123b0ad53713874f95f3e72e57cf801b50f4f7ac9f8bb1f90856891f7a014200",
-"grootte": 13977
+"sha": "c8a1037e95a790960e93d20e0b8dcfed872965142f5ffae7f61a5ba046f52c76",
+"grootte": 14127
 },
 "govee.js": {
-"sha": "8361c56a12ffd05e5c5aba78a432e51003f6c18722d4cdb2c77d228400c62d75",
-"grootte": 5975
+"sha": "d65d47e08f981beb87f6a736040339f1fb22afc71660dc9a5d20b927b87a6e24",
+"grootte": 6085
 },
 "automaat.js": {
 "sha": "f2ddf1d1126a2a85b59d7b07547fdd51fc806d90a0e65dcc053ed52e8b71cfb8",
@@ -43,52 +43,64 @@
 "grootte": 4391
 },
 "energiemeter.js": {
-"sha": "0d3be4619c2339930fe420f3c935818d9cf16982f77bcdbe0a0877f6cc2779ef",
-"grootte": 14916
+"sha": "6465ef72e53a06648c63d1f4534e0359eb04f3e7c425755db0d4c6b15d37405a",
+"grootte": 15086
 },
 "spotify.js": {
-"sha": "349d77998f90df3388dcbb695e51c54998974d6a7e6ef4177cb10d7a0d9a8f12",
-"grootte": 18873
+"sha": "4ef64a056937f14a76604111ff6e7cb1d5d688994b61997d3bb82fd4943fffa4",
+"grootte": 19003
 },
 "vakantie.js": {
 "sha": "3f697bb3fc6256c60c34823bcf8e35e2e585bde34cb08bd387424ed30b3a6dd0",
 "grootte": 2583
 },
 "xbox.js": {
-"sha": "d570f52d7e4b413a8c07aed6c30b685da45615cf95b12df3498b619d23ef2831",
-"grootte": 3701
+"sha": "5cae8187f0d85390684bd28c671cd0ec7d38f2d33066b00c0a170e0b7ba34789",
+"grootte": 3891
 },
 "eufy.js": {
-"sha": "c699879a5ace8d217690c7c338c680d3f9ea36f034dd02b48fd171f450168585",
-"grootte": 27498
+"sha": "4df0964d1b441f89b11578d007020452b3b88c50b49656879149bdeedd7a5277",
+"grootte": 28048
 },
 "spotifycast.js": {
-"sha": "3571ad22dcbe2d7d3bb61cf6268358a75a5debf7fd64384ae3b0ad357fb591ff",
-"grootte": 6740
+"sha": "0e96a9a8e2f4b5264ca11e68f2f86b836d3b313a5d526e9e17f3f906c6cc666b",
+"grootte": 6890
 },
 "samsung.js": {
-"sha": "c70af8c8b924247c92930258188a59b11fdf1f822068086c28b0f109cb4c5e2a",
-"grootte": 9092
+"sha": "47b43df229c854de9bb3e464b799a8e6cdb63f8dfe803afaca8a02059a505cf6",
+"grootte": 9242
 },
 "netzoek.js": {
-"sha": "0150e492d57c7730e354f4269395bf02ac6d70c9924cf2c802ace00ac6e3a2ce",
-"grootte": 7752
+"sha": "45439b06ba4978d195f5846ef6f50933b35db1a8cb16bc142a159216eaaf2286",
+"grootte": 7942
 },
 "roborock.js": {
-"sha": "8100ca55bcdcfa54a58ea487432a21bfa30126dcdd0fa6e4906b9551d27603be",
-"grootte": 32596
+"sha": "a99c7dbe6d5d6e2c939b01b59cb8129f1c68fd094a9140989abadef6c1aa1031",
+"grootte": 32746
 },
 "hon.js": {
-"sha": "e8bbc5b494a1175ca755c6f0e03dc6e6b32ce0ed4315ef9772fd75c516ef756d",
-"grootte": 11527
+"sha": "94b8b5d1346d2e2a3cb8d7e58425c1db6eca1cfc587095a951119c1d4d867b7f",
+"grootte": 11657
 },
 "deco.js": {
-"sha": "2450baea941e8e46bc0bf3e9372cbff1741448485b7f867afa7321469f19a522",
-"grootte": 13885
+"sha": "b8126de5b8920b0f2015ebdcd9d3dc5aa9a4e157821e7d62c612b791a10bbf6a",
+"grootte": 14075
 },
 "kluis.js": {
-"sha": "972277e944f1ab53ebff20f8eb78c0f1317f74ae92a68f01bd3487dbaa8a830b",
-"grootte": 1882
+"sha": "04837c8ac998178561cfb86463a6c3a09029f6af20b502ffc07860748b18310b",
+"grootte": 2012
+},
+"reken.js": {
+"sha": "5264e4186f418dd579570bb7ba43860c47635787751313b0194f49c89b3b12e9",
+"grootte": 4985
+},
+"foutlog.js": {
+"sha": "f885031a8638038637020a0f3dab467ec77a300ebd9a4ba028147f638528bf0c",
+"grootte": 3678
+},
+"planner.js": {
+"sha": "2d852126823e0341c7a55facca54c99c02897d44e0ef797dc3bb99c0f1dde9fe",
+"grootte": 3398
 },
 "tv-pagina.js": {
 "sha": "e1db51aff001f2eeb338cf4f8885083be3c3f7eba8889717665c719d8f12a00c",
