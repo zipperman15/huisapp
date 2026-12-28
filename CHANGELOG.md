@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.136
+- isWeg()/wegGezien: overgeslagen weggehaalde meldingen niet meer van inst.weg gesnoeid. lampweg-meldingen alleen nog met inst.lampWegMelden.
+
 ## 10.135
 - overstapBasis: gemDag met SEIZOEN-profiel per maand; weekOverzicht prijs via prijsDag (weekend dal, doordeweeks 25% dal).
 
