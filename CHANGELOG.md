@@ -1,5 +1,9 @@
 # Huis-app — wat is er veranderd
 
+## 10.139
+- smartlife.zet omwikkeld: aan:false naar nooitUit-stekker geweigerd + logboek; tuyaSoort nooit lamp bij nooitUit.
+- Kerstthema 6-26 dec, daarna alleen met online kerstboomrol; Kerst-moment tot 26 dec.
+
 ## 10.138
 - rolVeilig: stekker met koel/vriez-naam verliest rol (kerstboom/ledstrip/sluip) en krijgt plek; kerstboomstap slaat offline en nooitUit over.
 - foutlog.js (lege catches → meldFout, ook van de telefoon via /api/foutlog; e-mail/MAC/IP/sleutels weggepoetst), planner.js (setInterval centraal, geen overlap, hangen gemeld), reken.js + rekentests als publicatiepoort.
