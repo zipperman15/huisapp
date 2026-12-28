@@ -1,5 +1,9 @@
 # Huis-app — wat is er veranderd
 
+## 10.141
+- lichtLagen/lichtBronnen: radial gradient per lamp (plek uit plattegrond, hoogte per soort, eigen kleur/bri); avondBasis schaalt met totale helderheid.
+- Bollamp matglas + voet; kat binnen uit; warmte-raster, tv-tegel; tikvlakken >= 44 pt (nuvaak, minikop, schakel, koof, tekstknop, greep, potlood).
+
 ## 10.140
 - smartlife.zet: aan:false bij thermostaat zonder schakelaar = laagste setpoint (badkamervloer buiten schema).
 - mzVorigLicht als var (TDZ bij vroege live-update).
