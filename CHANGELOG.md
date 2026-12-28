@@ -1,5 +1,11 @@
 # Huis-app — wat is er veranderd
 
+## 10.132
+- Badkamerthermostaat verwarmt aan/uit -> leer.verwacht(bad:vloer, venster 75 s); leer: venster per verwachting, recent 90 s, grootste passende sprong.
+
+## 10.131
+- PLAUSIBEL/leerOnlogisch(): zelfcheck-tip bij geleerd vermogen buiten logisch bereik; leerFixBlad hernoemt (samen) of vergeet.
+
 ## 10.130
 - Badkamerschema standaard 6:45-7:45 op 20 graden; eenmalige migratie bad2045 voor bestaand schema.
 
