@@ -1,5 +1,9 @@
 # Huis-app — wat is er veranderd
 
+## 10.140
+- smartlife.zet: aan:false bij thermostaat zonder schakelaar = laagste setpoint (badkamervloer buiten schema).
+- mzVorigLicht als var (TDZ bij vroege live-update).
+
 ## 10.139
 - smartlife.zet omwikkeld: aan:false naar nooitUit-stekker geweigerd + logboek; tuyaSoort nooit lamp bij nooitUit.
 - Kerstthema 6-26 dec, daarna alleen met online kerstboomrol; Kerst-moment tot 26 dec.
