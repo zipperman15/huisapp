@@ -1,5 +1,11 @@
 # Huis-app — wat is er veranderd
 
+## 10.135
+- overstapBasis: gemDag met SEIZOEN-profiel per maand; weekOverzicht prijs via prijsDag (weekend dal, doordeweeks 25% dal).
+
+## 10.134
+- prijsAltijdAan (88/168 dal) en prijsNacht; basisNu prijs; nacht>=1.5 advies via sluipUrenJaar; koelStand niet dubbel naast vriezerstekker (soort dubbel).
+
 ## 10.133
 - leer: app-kWh per meting begrensd op meter min 0,8x basis; 5 min te veel actief -> oudste sluiten; oude dagen met app > totaal geschaald.
 
