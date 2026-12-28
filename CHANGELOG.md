@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.133
+- leer: app-kWh per meting begrensd op meter min 0,8x basis; 5 min te veel actief -> oudste sluiten; oude dagen met app > totaal geschaald.
+
 ## 10.132
 - Badkamerthermostaat verwarmt aan/uit -> leer.verwacht(bad:vloer, venster 75 s); leer: venster per verwachting, recent 90 s, grootste passende sprong.
 
