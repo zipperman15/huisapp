@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.130
+- Badkamerschema standaard 6:45-7:45 op 20 graden; eenmalige migratie bad2045 voor bestaand schema.
+
 ## 10.129
 - Takenlijst: vriezer schoonmaken (doen vriezerschoon).
 
