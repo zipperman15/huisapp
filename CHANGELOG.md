@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.147
+- Tekst stookgrens verduidelijkt.
+
 ## 10.146
 - Warmtemeter: extra.warmteStanden, /api/warmte (GET/POST, weg), perioden met graaddagen (EP.gdDag), MJ/graaddag, vergelijking; blad 66-warmtemeter.js; Nog-te-doen na 7 dagen; routes6.
 
