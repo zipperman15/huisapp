@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.143
+- apparaten.stand: per speakernaam alleen het laatst geziene adres; bediening ook naar dat adres.
+
 ## 10.142
 - zelfcheck: sl.stekkers is een aantal, lus over sluipIds(); tips daarna verschenen nooit.
 - Migratie badvloerNaam: geleerde Magnetron 300-600 W -> Badkamervloer (samenvoegen) bij badThermo.
