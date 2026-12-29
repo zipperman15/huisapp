@@ -1,5 +1,10 @@
 # Huis-app — wat is er veranderd
 
+## 10.145
+- apparaten.ververs: bekende _tv-adressen elke ronde proberen als ze niet in tvs staan; bedien speaker naar laatst gezien adres.
+- sluip: reeks/rustW (30 min stabiel, tv uit, overdag) -> stand-by; sluipStand.rust; rapport gebruikt rust boven meet; grens gebruikt rust.
+- Winterthema: ijspegels alleen bij vorst (<1 graad of __vorst), dun/ongelijk.
+
 ## 10.144
 - robotVast(): bij staat 'loopt vast'/fout of 3 ritjes <10 min binnen 90 min: logboek, push (hoog), app-melding; max 1x per 2 uur.
 
