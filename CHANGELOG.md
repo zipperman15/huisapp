@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.146
+- Warmtemeter: extra.warmteStanden, /api/warmte (GET/POST, weg), perioden met graaddagen (EP.gdDag), MJ/graaddag, vergelijking; blad 66-warmtemeter.js; Nog-te-doen na 7 dagen; routes6.
+
 ## 10.145
 - apparaten.ververs: bekende _tv-adressen elke ronde proberen als ze niet in tvs staan; bedien speaker naar laatst gezien adres.
 - sluip: reeks/rustW (30 min stabiel, tv uit, overdag) -> stand-by; sluipStand.rust; rapport gebruikt rust boven meet; grens gebruikt rust.
