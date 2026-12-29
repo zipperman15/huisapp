@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.144
+- robotVast(): bij staat 'loopt vast'/fout of 3 ritjes <10 min binnen 90 min: logboek, push (hoog), app-melding; max 1x per 2 uur.
+
 ## 10.143
 - apparaten.stand: per speakernaam alleen het laatst geziene adres; bediening ook naar dat adres.
 
