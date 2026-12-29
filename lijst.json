@@ -1,14 +1,14 @@
 {
 "huisapp": true,
-"versie": "10.141",
+"versie": "10.142",
 "bestanden": {
 "server.js": {
-"sha": "f0d71e76b97a9edf0e2a015626f0b55b9cdf6b22ff2e55f894da6e59d29264aa",
-"grootte": 432651
+"sha": "0a83ecf87aa6b58e639603d2089dadc1562650cc1ee6164be40ae93398477468",
+"grootte": 433782
 },
 "index.html": {
-"sha": "83a9a01bf6891463841df4b7cf1d9bdd8b22b12eb734410a8aefbefc1dc6e452",
-"grootte": 1438854
+"sha": "6fa84fda033e0c86ea98c4b9ed28ea7f5aad5db5fe798c3cf90ae1e4ebdc5e60",
+"grootte": 1439255
 },
 "leer.js": {
 "sha": "2cfab1324e6c7c9f8926d7ba47e4a00a7314b42322c7e4099bc792233fd4d03d",
@@ -95,8 +95,8 @@
 "grootte": 4985
 },
 "foutlog.js": {
-"sha": "f885031a8638038637020a0f3dab467ec77a300ebd9a4ba028147f638528bf0c",
-"grootte": 3678
+"sha": "d0a5d8ce8a682b15bb7cd0eb25acc90e39565233b5170afcc44773cd43422108",
+"grootte": 4023
 },
 "planner.js": {
 "sha": "2d852126823e0341c7a55facca54c99c02897d44e0ef797dc3bb99c0f1dde9fe",

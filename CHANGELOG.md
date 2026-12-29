@@ -1,5 +1,10 @@
 # Huis-app — wat is er veranderd
 
+## 10.142
+- zelfcheck: sl.stekkers is een aantal, lus over sluipIds(); tips daarna verschenen nooit.
+- Migratie badvloerNaam: geleerde Magnetron 300-600 W -> Badkamervloer (samenvoegen) bij badThermo.
+- foutlog: veld bij = ontstaansregel uit de stack.
+
 ## 10.141
 - lichtLagen/lichtBronnen: radial gradient per lamp (plek uit plattegrond, hoogte per soort, eigen kleur/bri); avondBasis schaalt met totale helderheid.
 - Bollamp matglas + voet; kat binnen uit; warmte-raster, tv-tegel; tikvlakken >= 44 pt (nuvaak, minikop, schakel, koof, tekstknop, greep, potlood).
