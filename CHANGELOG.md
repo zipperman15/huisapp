@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.149
+- Weer: morgenMax. Ontdooi-seintje 19:00 bij morgenMax <= 0, nov-mrt, max 1x/14 dagen, alleen met vriezer-stekker.
+
 ## 10.148
 - tuya: altijdAan bij nooitUit, schakelbaar false; tegel toont slot + watt. Plek buiten/schuur/tuin -> kamer tuin (zonder eigen assign).
 
