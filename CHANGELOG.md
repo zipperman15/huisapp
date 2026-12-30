@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.151
+- CSS: body.energie namen licht + donkere pil voor tuin/voordeur; geen dag-filter in energie.
+
 ## 10.150
 - leer.verwacht('tv:aan') bij tv aan/uit (elke 5 s gecontroleerd).
 
