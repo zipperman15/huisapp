@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.152
+- leer.kandidaten: namen met een app-gebonden apparaat (bron app) niet via patroonherkenning; test toegevoegd.
+
 ## 10.151
 - CSS: body.energie namen licht + donkere pil voor tuin/voordeur; geen dag-filter in energie.
 
