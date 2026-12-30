@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.150
+- leer.verwacht('tv:aan') bij tv aan/uit (elke 5 s gecontroleerd).
+
 ## 10.149
 - Weer: morgenMax. Ontdooi-seintje 19:00 bij morgenMax <= 0, nov-mrt, max 1x/14 dagen, alleen met vriezer-stekker.
 
