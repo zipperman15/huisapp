@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.148
+- tuya: altijdAan bij nooitUit, schakelbaar false; tegel toont slot + watt. Plek buiten/schuur/tuin -> kamer tuin (zonder eigen assign).
+
 ## 10.147
 - Tekst stookgrens verduidelijkt.
 
