@@ -1,5 +1,10 @@
 # Huis-app — wat is er veranderd
 
+## 10.155
+- leer.houdBeurten(naam, filter): beurten weg + dag-app/min en gemiddelde opnieuw.
+- Migratie badvloerOpruim: Badkamervloer-beurten van voor 10.152 buiten badBlok (+-15 min) weg.
+- Rekentest erbij (20).
+
 ## 10.154
 - nachtBlokken: app-wijzigingen binnen 10 min van t0 (lampWattVan / stekkerwatt) >= 60% -> automatisch antwoord; antwoord blijft bij samenvoegen.
 - roborock Q7: kleine codes via FOUTEN; robotVast-tip per borstel.
