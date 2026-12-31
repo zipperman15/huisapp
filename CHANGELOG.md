@@ -1,5 +1,10 @@
 # Huis-app — wat is er veranderd
 
+## 10.156
+- leer.zetWaarheid(naam, perDag, {bron, w}): dagen overschrijven, oudere dagen weg, vreemde vermogens weg; kwhJaar/uur-per-dag uit volle waarheid-dagen.
+- badVerleden(): elk uur uit sluipLog warm[BAD_ZONE].
+- Rekentest (21).
+
 ## 10.155
 - leer.houdBeurten(naam, filter): beurten weg + dag-app/min en gemiddelde opnieuw.
 - Migratie badvloerOpruim: Badkamervloer-beurten van voor 10.152 buiten badBlok (+-15 min) weg.
