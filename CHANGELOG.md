@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.166
+- gangAutoUit: verse /sensors bij elke beslissing; lamp die < 3 min geleden aanging nooit uit; alleen als er een ganglamp aan is.
+
 ## 10.165
 - gong: speakers in een kamer met een tv altijd overslaan (inst.gongTvKamer=true om terug te zetten).
 
