@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.153
+- Meetpunten per stekker (extra.meetpunten, /api/meetpunt), voorNa in sluiprapport (7 dagen voor vs na uit sluipLog); migratie vriezerIjsvrij 31-12 11:00; knop in rapport.
+
 ## 10.152
 - leer.kandidaten: namen met een app-gebonden apparaat (bron app) niet via patroonherkenning; test toegevoegd.
 
