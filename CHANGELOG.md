@@ -1,5 +1,9 @@
 # Huis-app — wat is er veranderd
 
+## 10.154
+- nachtBlokken: app-wijzigingen binnen 10 min van t0 (lampWattVan / stekkerwatt) >= 60% -> automatisch antwoord; antwoord blijft bij samenvoegen.
+- roborock Q7: kleine codes via FOUTEN; robotVast-tip per borstel.
+
 ## 10.153
 - Meetpunten per stekker (extra.meetpunten, /api/meetpunt), voorNa in sluiprapport (7 dagen voor vs na uit sluipLog); migratie vriezerIjsvrij 31-12 11:00; knop in rapport.
 
