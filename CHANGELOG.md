@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.161
+- gangAutoUit(): elke minuut; hal/gang Hue-lampen uit na 10 min zonder beweging op gangsensors, tenzij binnen 3 uur via de app aangezet. inst.gangAutoUit=false zet het uit.
+
 ## 10.160
 - smartlife thermo.verwarmt: zonder work_state/valve_state/heating(-state) -> aan && doel-temp >= 0,3; verwarmtGeschat.
 - badVerleden: 28-31 dec uit badBlok, vanaf 1 jan gemeten; daarvoor niets.
