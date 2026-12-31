@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.162
+- gangAutoUit: 3 minuten in plaats van 10.
+
 ## 10.161
 - gangAutoUit(): elke minuut; hal/gang Hue-lampen uit na 10 min zonder beweging op gangsensors, tenzij binnen 3 uur via de app aangezet. inst.gangAutoUit=false zet het uit.
 
