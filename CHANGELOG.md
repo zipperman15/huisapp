@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.164
+- vuurwerk: 30 fps, dpr max 1,5, minder vonken, strokes per kleur gebundeld (soepel-test weer groen).
+
 ## 10.163
 - 67-vuurwerk.js: canvas-vuurwerk boven de dakrand (pijlen, 5 soorten, zwaartekracht, fonkelen, rook), kleurflits, aftellen + nieuwjaarswens; drukte per tijd; oude SVG/span-vuurwerk uit.
 
