@@ -1,5 +1,10 @@
 # Huis-app — wat is er veranderd
 
+## 10.158
+- kijkHueExtra: ZLLLightLevel (lux, dark, tholddark) per bewegingssensor via mac; mac niet naar de telefoon.
+- stand.gangOverdag: hal/gang-lampen aan zonder app tussen zonsopgang+30 en ondergang-30.
+- Deel met Claude: bewegingssensors + gangOverdagAan.
+
 ## 10.157
 - stekVerleden(): elk uur per meterstekker perDag uit sluipLog stek (volle dagen) -> leer.zetWaarheid op sleutel stekker:tuya:<id>.
 - zetWaarheid accepteert sleutel; apparatenlijst ontdubbelt op naam (waarheid, dan meeste metingen).
