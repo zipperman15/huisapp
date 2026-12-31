@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.165
+- gong: speakers in een kamer met een tv altijd overslaan (inst.gongTvKamer=true om terug te zetten).
+
 ## 10.164
 - vuurwerk: 30 fps, dpr max 1,5, minder vonken, strokes per kleur gebundeld (soepel-test weer groen).
 
