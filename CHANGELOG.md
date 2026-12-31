@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.163
+- 67-vuurwerk.js: canvas-vuurwerk boven de dakrand (pijlen, 5 soorten, zwaartekracht, fonkelen, rook), kleurflits, aftellen + nieuwjaarswens; drukte per tijd; oude SVG/span-vuurwerk uit.
+
 ## 10.162
 - gangAutoUit: 3 minuten in plaats van 10.
 
