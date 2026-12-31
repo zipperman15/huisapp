@@ -1,5 +1,10 @@
 # Huis-app — wat is er veranderd
 
+## 10.157
+- stekVerleden(): elk uur per meterstekker perDag uit sluipLog stek (volle dagen) -> leer.zetWaarheid op sleutel stekker:tuya:<id>.
+- zetWaarheid accepteert sleutel; apparatenlijst ontdubbelt op naam (waarheid, dan meeste metingen).
+- Rekentest (22).
+
 ## 10.156
 - leer.zetWaarheid(naam, perDag, {bron, w}): dagen overschrijven, oudere dagen weg, vreemde vermogens weg; kwhJaar/uur-per-dag uit volle waarheid-dagen.
 - badVerleden(): elk uur uit sluipLog warm[BAD_ZONE].
