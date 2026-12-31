@@ -1,5 +1,10 @@
 # Huis-app — wat is er veranderd
 
+## 10.160
+- smartlife thermo.verwarmt: zonder work_state/valve_state/heating(-state) -> aan && doel-temp >= 0,3; verwarmtGeschat.
+- badVerleden: 28-31 dec uit badBlok, vanaf 1 jan gemeten; daarvoor niets.
+- Deel met Claude: knoppen .knop.vol / .knop.
+
 ## 10.159
 - duw(true) elke seconde: alleen p1-delta; volledige stand() elke 4 s, bij expliciete duw() of nieuwe luisteraar.
 - leerGebeurtenis uit/klaar: logBoek('Energie'), ontdubbeld met leer-melding; wieWeek opgeschoond van apparaatnamen.
