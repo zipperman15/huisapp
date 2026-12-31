@@ -1,5 +1,9 @@
 # Huis-app — wat is er veranderd
 
+## 10.159
+- duw(true) elke seconde: alleen p1-delta; volledige stand() elke 4 s, bij expliciete duw() of nieuwe luisteraar.
+- leerGebeurtenis uit/klaar: logBoek('Energie'), ontdubbeld met leer-melding; wieWeek opgeschoond van apparaatnamen.
+
 ## 10.158
 - kijkHueExtra: ZLLLightLevel (lux, dark, tholddark) per bewegingssensor via mac; mac niet naar de telefoon.
 - stand.gangOverdag: hal/gang-lampen aan zonder app tussen zonsopgang+30 en ondergang-30.
