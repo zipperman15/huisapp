@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.173
+- Merk en type: Plakken van Claude (HUISAPP-LABELS [json]); koppelt op naam, behoudt bestaande velden.
+
 ## 10.172
 - stand.apparaatOpen {zonderMerk, zonderLabel}; Nog te doen: merktype en energielabel.
 - Deel met Claude: apparatenMerk (naam, soort, merk, type, label, labelKwh, gemetenKwh; geen opm).
