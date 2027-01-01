@@ -1,5 +1,10 @@
 # Huis-app — wat is er veranderd
 
+## 10.175
+- leer.kandidaten: apparaten met waarheid.bron 'thermostaat' nooit via de meter.
+- gangDagDrempel: zet niets meer, herstelt alleen opgeslagen tholddark.
+- stand.badVandaag + Deel met Claude badkamervloerVandaag (min per uur, temp, doel, verwarmt, geschat).
+
 ## 10.174
 - Fout: GESCHIEDENIS 10.171 had doen als string; Nog te doen itereerde per teken (108x undefined). Entry hersteld, tedoen accepteert alleen arrays met id, rekentest bewaakt de vorm.
 
