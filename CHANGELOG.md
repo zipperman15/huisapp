@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.170
+- Migratie combiOven: Oven en Magnetron -> Combi-oven.
+
 ## 10.169
 - body.menuvol #paneel overflow-x:hidden (geen zijwaarts schuiven).
 - Migratie kookplaatSamen: leer.hernoem('Kookplaat','Inductie kookplaat',true).
