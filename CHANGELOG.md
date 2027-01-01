@@ -1,5 +1,9 @@
 # Huis-app — wat is er veranderd
 
+## 10.169
+- body.menuvol #paneel overflow-x:hidden (geen zijwaarts schuiven).
+- Migratie kookplaatSamen: leer.hernoem('Kookplaat','Inductie kookplaat',true).
+
 ## 10.168
 - gangDagDrempel(): elke 5 min; overdag (zon op+30 .. onder-30) tholddark=0 op de lichtsensors van gang-bewegingssensors, eigen waarde bewaard in inst.gangDrempel en 's avonds terug.
 - Sluipstekker-advies: 'De app zet hem 's nachts al uit'.
