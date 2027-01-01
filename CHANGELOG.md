@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.174
+- Fout: GESCHIEDENIS 10.171 had doen als string; Nog te doen itereerde per teken (108x undefined). Entry hersteld, tedoen accepteert alleen arrays met id, rekentest bewaakt de vorm.
+
 ## 10.173
 - Merk en type: Plakken van Claude (HUISAPP-LABELS [json]); koppelt op naam, behoudt bestaande velden.
 
