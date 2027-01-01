@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.176
+- Lamppaneel: − en + (data-lpd, 10%) naast 20/50/100; kamerschuif: − en + (data-kdstap); volknop 44 px.
+
 ## 10.175
 - leer.kandidaten: apparaten met waarheid.bron 'thermostaat' nooit via de meter.
 - gangDagDrempel: zet niets meer, herstelt alleen opgeslagen tholddark.
