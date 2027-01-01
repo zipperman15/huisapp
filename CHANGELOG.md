@@ -1,5 +1,9 @@
 # Huis-app — wat is er veranderd
 
+## 10.172
+- stand.apparaatOpen {zonderMerk, zonderLabel}; Nog te doen: merktype en energielabel.
+- Deel met Claude: apparatenMerk (naam, soort, merk, type, label, labelKwh, gemetenKwh; geen opm).
+
 ## 10.171
 - /api/apparaatinfo (GET lijst, POST opslaan/verwijderen) in extra.apparaatInfo; apparaatLijst() vult vooraf in uit apparaten (tv-model via :8001, cast-model), roborock, batterijLijst, Hue productnamen, Smart Life, vaste items.
 - 68-apparaatinfo.js: lijst per soort, invulformulier, nieuw apparaat.
