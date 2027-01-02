@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.179
+- claudePlakVerwerk/claudePlakBlad: soorten label, warmte {maand,gj}, nachtblok {wat,van?}; knop ook in Deel met Claude.
+
 ## 10.178
 - koelWaakhond(): elke 2 min; nooitUit-stekker uit -> aan + push; 4 uur < 2 W terwijl aan -> push (max 1x per 12 uur).
 
