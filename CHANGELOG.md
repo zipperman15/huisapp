@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.177
+- gangAutoUit: 1 minuut (was 3), elke 20 s; net-aan bescherming 1 minuut.
+
 ## 10.176
 - Lamppaneel: − en + (data-lpd, 10%) naast 20/50/100; kamerschuif: − en + (data-kdstap); volknop 44 px.
 
