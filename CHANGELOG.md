@@ -1,5 +1,8 @@
 # Huis-app — wat is er veranderd
 
+## 10.178
+- koelWaakhond(): elke 2 min; nooitUit-stekker uit -> aan + push; 4 uur < 2 W terwijl aan -> push (max 1x per 12 uur).
+
 ## 10.177
 - gangAutoUit: 1 minuut (was 3), elke 20 s; net-aan bescherming 1 minuut.
 
